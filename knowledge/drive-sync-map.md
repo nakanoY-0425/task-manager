@@ -90,3 +90,6 @@
 リポジトリにない（Googleドライブが正本の）資料：カリキュラム概要（16us48q5ylIbC4oFDCL16OeNpWi2otmeeJgF31NTdLtw）、売れるトレーナー経営者の教科書（19VbjKxaohAXwz2HKvbRdZE0_Fr6eqM_8sSyRJI6-c7k）、商品設計テンプレート（1Cv60-h69PuHRsh04NYRO2mD3NR9gZZHszNRkt0Pf4uc）、受講生ロードマップ12ヶ月版（1H0WRTtVM-mJOeFy-ruNN-MY1121PZJLY5dp0ePgbx3Y）、地上戦パートナー候補リスト（1AGWHAdYN00KFC_R4AJ-ooaz363BfUjcK75S5BzuixH8）、営業資料（スライド）最新版（1apveOHqHy8Q4bsau3nb8UUPrGI0x4kWULE2eyf43zAA、2026-11-15作成）、営業資料の修正指示v2（1kWvGRW9pw047rroNOq6TE2a0oCJJJhyVDb9DGEnVdTY）、営業資料 全スライド解説（13pN89Cqlpcj3316wojxYtB6hOoj_KjdVA3-_g3jEHw4）、提出用ワークシートのテンプレート9本（IDは`submission-worksheet-templates.md`参照）。
 
 **2026-11-15：上記を含め、ナレッジ関連のGoogleドキュメント・スプレッドシートはすべて共有フォルダ「トレーナー経営大学_ナレッジ共有」の中に移動済み**（学習テキスト第0〜10章・地上戦ナレッジ・YouTube運用代行パッケージ・カリキュラム概要・教科書・商品設計テンプレート・受講生ロードマップ・地上戦パートナー候補リスト・修正指示v2・全スライド解説・ワークシート9本の計29件）。フォルダ内のファイルは水流さんに編集権限が自動で付く。フォルダ外に残っているのは、水流さん所有の元の営業資料38枚デッキ（16Lq9uWUx1Bnbp9kGqFte_7FZzqDKDQStdNE0hgY8dQs、こちらのアカウントでは移動不可）のみ。
+
+### 2026-12-01追加
+- 7つの戦闘能力 診断シート（受講生用、スプレッドシート）：1ESdnGMlcxqkkFqEZ34ySG-xiEKPhYwJIQAaoHz9Yq8g（対応する説明は knowledge/systematization-framework.md 11章）
