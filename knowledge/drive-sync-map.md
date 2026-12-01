@@ -92,4 +92,4 @@
 **2026-11-15：上記を含め、ナレッジ関連のGoogleドキュメント・スプレッドシートはすべて共有フォルダ「トレーナー経営大学_ナレッジ共有」の中に移動済み**（学習テキスト第0〜10章・地上戦ナレッジ・YouTube運用代行パッケージ・カリキュラム概要・教科書・商品設計テンプレート・受講生ロードマップ・地上戦パートナー候補リスト・修正指示v2・全スライド解説・ワークシート9本の計29件）。フォルダ内のファイルは水流さんに編集権限が自動で付く。フォルダ外に残っているのは、水流さん所有の元の営業資料38枚デッキ（16Lq9uWUx1Bnbp9kGqFte_7FZzqDKDQStdNE0hgY8dQs、こちらのアカウントでは移動不可）のみ。
 
 ### 2026-12-01追加
-- 7つの戦闘能力 診断シート（受講生用、スプレッドシート）：1ESdnGMlcxqkkFqEZ34ySG-xiEKPhYwJIQAaoHz9Yq8g（対応する説明は knowledge/systematization-framework.md 11章）
+- パーソナルトレーナー向け 地上戦診断シート（旧名：7つの戦闘能力 診断シート、スプレッドシート）：1ESdnGMlcxqkkFqEZ34ySG-xiEKPhYwJIQAaoHz9Yq8g（対応する説明は knowledge/systematization-framework.md 11章）
