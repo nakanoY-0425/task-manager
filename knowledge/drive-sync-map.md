@@ -62,7 +62,7 @@
 | knowledge/trainer-keiei-daigaku-competitor-research.md | 1nqNop3CTNMg-8KewNGEL7HXNRtHkZE71oCIihmUqbak |
 | knowledge/trainer-method-principles-knowledge.md | 19d_4_iyFy29ZBRJ7dRpQb5EuYjNucCqPqvtazSyplbg |
 | knowledge/study-materials/instructor-task-guides.md | 1j_tajpCqyPA3cbqyWzVFYOp30O_mf1TF-scRt2xCE0o |
-| knowledge/study-materials/curriculum-guide.md | 1ejYtM6Y4PHXeAhiNwqCq2SlhQ9CEwVjtykpJl3CDy5M |
+| knowledge/study-materials/curriculum-guide.md | 1ROc3LctGoJWbSUU1nbghCyZ7plhSByLrqHJWAiEbFrc |
 | technical-materials/README.md | 15g3de-f1J9XcYXZYAgxX4gnPrzEDfbOKCorZlNsiVAM |
 | technical-materials/curriculum_map.md | 1ITfMOx2oFbb0g0JJ7W55hUwHRE2o8CyqcWP8ktT3RIs |
 | technical-materials/issues_for_review.md | 141wk8C-wKRYbmZ7aBdtmkwv77fKupfGu41BrJsAWpZQ |

@@ -11,16 +11,16 @@
 | ファイル | 内容 | ドキュメントID |
 |---|---|---|
 | 【テンプレート】最初の2週間（STEP1）タスク表（旧：1週目タスク表） | 契約直後の2週間の進め方＋8タスク（C0-01、C1-03・C1-08〜C1-11、C1-04、C3-01）＋後ろに回したタスクの説明＋提出用ワークシートへのリンク欄 | `1sT0P732sWxGqpHpMcxwJNFoOrZ9iP2zU3yBytqNb8lI` |
-| 【テンプレート】第1章｜提出用ワークシート | C1-01〜C1-13（13タスク） | `1yOV3Y0zSvrtT60Ivcwy4uria4bS4xj4ZLdcjhdkG3Jc` |
+| 【テンプレート】第1章｜提出用ワークシート | C1-01〜C1-13（12タスク、C1-06は削除） | `1yOV3Y0zSvrtT60Ivcwy4uria4bS4xj4ZLdcjhdkG3Jc` |
 | 【テンプレート】第2章｜提出用ワークシート | C2-01〜C2-14（14タスク） | `1H5pnTqSu5ZQlP9FHaexls8gRDxapP6o5tDMW2InzwFo` |
-| 【テンプレート】第3章｜提出用ワークシート | C3-01〜C3-10（10タスク） | `1ATCjy0ONzKPYKpzSUawN82tL2zoKOPjWU56l8T3Dr1s` |
-| 【テンプレート】第4章｜提出用ワークシート | C4-01〜C4-12（12タスク） | `1eEUMmZ2K9QDYkb7GghrRiAKflph0bdfIcGVhFYYJC9U` |
-| 【テンプレート】第5章｜提出用ワークシート | C5-01〜C5-12（12タスク） | `1hbGyHYDuB4c10HCy1zvdKMGyGZ7KexUUwUe8rA_g7b0` |
-| 【テンプレート】第6章｜提出用ワークシート | C6-01〜C6-09（9タスク） | `1e8UCKZXl3m45VlwcA30tgtYuvjVqmBPOQIHhgxZlY0I` |
-| 【テンプレート】第7章｜提出用ワークシート | C7-01〜C7-10（10タスク） | `1Mal_7QRaOVo-Jn284PtsYeUS7H1P45HBUg3V28lmLdQ` |
-| 【テンプレート】第8章｜提出用ワークシート | C8-01〜C8-14（14タスク） | `1o7dbz5KAnE1Cc-LP7yRr_NRbokp7TIFnxHak_Qr3sJU` |
+| 【テンプレート】第3章｜提出用ワークシート | C3-01〜C3-10（9タスク、C3-08は削除） | `1ATCjy0ONzKPYKpzSUawN82tL2zoKOPjWU56l8T3Dr1s` |
+| 【テンプレート】第4章｜提出用ワークシート | C4-01〜C4-12（8タスク、C4-03〜C4-06は削除） | `1eEUMmZ2K9QDYkb7GghrRiAKflph0bdfIcGVhFYYJC9U` |
+| 【テンプレート】第5章｜提出用ワークシート | C5-01〜C5-12（11タスク、C5-10は削除） | `1hbGyHYDuB4c10HCy1zvdKMGyGZ7KexUUwUe8rA_g7b0` |
+| 【テンプレート】第6章｜提出用ワークシート | C6-01〜C6-09（8タスク、C6-06は削除） | `1e8UCKZXl3m45VlwcA30tgtYuvjVqmBPOQIHhgxZlY0I` |
+| 【テンプレート】第7章｜提出用ワークシート | C7-01〜C7-10（9タスク、C7-07は削除） | `1Mal_7QRaOVo-Jn284PtsYeUS7H1P45HBUg3V28lmLdQ` |
+| 【テンプレート】第8章｜提出用ワークシート | C8-10〜C8-14（5タスク、C8-01〜C8-09は削除） | `1o7dbz5KAnE1Cc-LP7yRr_NRbokp7TIFnxHak_Qr3sJU` |
 
-いずれも第1〜8章の各タスク（計94タスク）に1対1で対応しており、正式タスク表（`individual-consulting-product-design.md`で参照している「受講生ロードマップ_12ヶ月版」スプレッドシート）のタスクID・タスク名と一致する。**第9・10章（12ヶ月コースのみ、SNS関連）のテンプレートは今回のフォルダ内には見当たらなかった**（未作成、または別の場所にある可能性があるため断定しない）。
+いずれも第1〜8章の各タスクに1対1で対応しており（2026-12-01にタスクを127件→102件に整理した際、消したタスクの欄はワークシートからも削除し、第1〜8章は計76タスク）、正式タスク表（`individual-consulting-product-design.md`で参照している「受講生ロードマップ_12ヶ月版」スプレッドシート）のタスクID・タスク名と一致する。**第9・10章（12ヶ月コースのみ、SNS関連）のテンプレートは今回のフォルダ内には見当たらなかった**（未作成、または別の場所にある可能性があるため断定しない）。
 
 ## 各ワークシートの共通フォーマット
 
