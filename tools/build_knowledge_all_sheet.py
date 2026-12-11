@@ -29,9 +29,14 @@ ws2.append(['No','カテゴリ','資料名','見出し（章・節）','分割',
 ws1.append(['No','カテゴリ','資料名','全文タブの行','文字数','Googleドキュメント'])
 row=2; total=0
 for i,f in enumerate(files,1):
-    d=m.get(f); cat,name=toc.get(d,['（目次外）',f.split('/')[-1]])
-    if not cat: cat='3. 集客'
+    d=m.get(f)
     text=open(REPO+'/'+f,encoding='utf-8').read()
+    if d in toc: cat,name=toc[d]
+    else:
+        # 名前一覧にまだない資料も必ず入れる（英語のファイル名ではなく、本文の最初の見出しを資料名にする）
+        h=next((l.lstrip('#').strip() for l in text.splitlines() if l.startswith('#')),f.split('/')[-1])
+        cat,name='（新規・分類待ち）',h
+        print('名前一覧にない資料:',f,file=sys.stderr)
     # split at ## headings (level 1-2)
     parts=re.split(r'(?m)^(?=#{1,2} )',text)
     parts=[p for p in parts if p.strip()]
