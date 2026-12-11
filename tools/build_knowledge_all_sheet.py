@@ -72,7 +72,8 @@ for f in txts:
         ws2.append([i,cat,name,'原本の本文',f'{j}/{len(chunks)}' if len(chunks)>1 else '',(NOTE if j==1 else '')+c])
         row+=1
     total+=len(text)
-    ws1.append([i,cat,name,f'{start}〜{row-1}',len(text),'（原本PDFはリポジトリ内。ドキュメント版なし）'])
+    links=json.load(open(REPO+'/tools/technical_pdf_links.json',encoding='utf-8'))
+    ws1.append([i,cat,name,f'{start}〜{row-1}',len(text),'原本PDF：'+links.get(mm.group(1),links['folder'])])
     files.append(f)
 for ws in (ws1,ws2):
     for c in ws[1]: c.font=hdr; c.fill=fill
