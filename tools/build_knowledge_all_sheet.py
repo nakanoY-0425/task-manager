@@ -12,8 +12,12 @@ for line in open(REPO+'/knowledge/drive-sync-map.md',encoding='utf-8'):
 m['knowledge/drive-sync-map.md']='16hJxmg3ow0sXo_MiWXxS2Gi17wCjr4uIophOXMXmmXs'
 import json
 toc=json.load(open(REPO+'/tools/knowledge_all_sheet_names.json',encoding='utf-8'))  # docid -> [cat,name]
-files=subprocess.check_output(['git','-C',REPO,'ls-files'],text=True).split('\n')
+files=subprocess.check_output(['git','-C',REPO,'-c','core.quotepath=off','ls-files'],text=True).split('\n')
 files=[f for f in files if (f.endswith('.md') or f.endswith('.csv')) and f!='README.md']
+# 技術教材の原本の本文（PDFから取り出した文字）も入れる。誤りの直しは『原本の誤り・修正済み表現一覧』が正
+TXT_DIR='technical-materials/source/extracted_text/'
+txts=sorted([f for f in subprocess.check_output(['git','-C',REPO,'-c','core.quotepath=off','ls-files',TXT_DIR],text=True).split('\n') if f.endswith('.txt')],
+            key=lambda f:[int(x) for x in re.match(r'.*?/(\d+)-(\d+)-(\d+)',f).groups()])
 # order: by TOC order where available
 order={d:i for i,d in enumerate(toc.keys())}
 def key(f):
@@ -51,6 +55,25 @@ for i,f in enumerate(files,1):
     total+=len(text)
     url=f'https://docs.google.com/document/d/{d}/edit' if d else ''
     ws1.append([i,cat,name,f'{start}〜{row-1}',len(text),url])
+import unicodedata
+NOTE='【注意】これは原本PDFから取り出した文字をそのまま入れたものです。原本には誤り（筋肉名・グルカゴンの説明・てこの分類など）があり、正しい表現は「原本の誤り・修正済み表現一覧」が正です。「1セットで3セットの効果」などの効果の言い方は未検証で、外に出すときは使いません。\n\n'
+for f in txts:
+    i+=1
+    base=f.split('/')[-1][:-4]
+    mm=re.match(r'(\d+-\d+-\d+).*?「(.+?)」',base)
+    prog='プログラムA' if base.startswith('1-') else 'プログラムB'
+    name=f'{prog} {mm.group(1)}「{mm.group(2)}」（原本の本文）'
+    cat='9. 技術教材（原本の本文）'
+    from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
+    text=ILLEGAL_CHARACTERS_RE.sub('\n',unicodedata.normalize('NFKC',open(REPO+'/'+f,encoding='utf-8').read()))
+    start=row
+    chunks=[text[k:k+LIMIT] for k in range(0,len(text),LIMIT)]
+    for j,c in enumerate(chunks,1):
+        ws2.append([i,cat,name,'原本の本文',f'{j}/{len(chunks)}' if len(chunks)>1 else '',(NOTE if j==1 else '')+c])
+        row+=1
+    total+=len(text)
+    ws1.append([i,cat,name,f'{start}〜{row-1}',len(text),'（原本PDFはリポジトリ内。ドキュメント版なし）'])
+    files.append(f)
 for ws in (ws1,ws2):
     for c in ws[1]: c.font=hdr; c.fill=fill
     ws.freeze_panes='A2'
@@ -76,6 +99,7 @@ lines=[
  '・正本はClaude側です。ナレッジを更新したら、このシートも作り直して差し替えます（リンクは同じまま）。',
  '・このシートを直接書き換えても、Claude側には反映されません。直したいことはClaudeに伝えてください。',
  '・「（Claudeの見立て）」「判断待ち」と書かれた部分は、確定した方針ではありません。',
+ '・技術教材（プログラムA 1-1-1〜1-1-12、プログラムB 2-1-1）は、原本PDFの本文も入っています（カテゴリ「9. 技術教材（原本の本文）」）。原本には誤りがあるため、正しい表現は「原本の誤り・修正済み表現一覧」を優先してください。',
  f'・資料数：{len(files)}　本文の文字数：約{total:,}文字',
 ]
 for l in lines: ws0.append([l])
