@@ -1,68 +1,270 @@
 {
-"1RgUgitP5FzrpS-xRRfoaZvi9ea0F8dWfslKEULyndr4":["0. 索引","索引（CLAUDE.md）"],
-"16hJxmg3ow0sXo_MiWXxS2Gi17wCjr4uIophOXMXmmXs":["0. 索引","共有ドライブの運用ルール・同期対応表"],
-"1Q0l6loDFQ8EUXi7Qbigzl3YUNitohdtFUxubdjXBM6c":["1. 思想・方針","人間力を土台とした自立型経営力育成メソッド"],
-"1LGOsdqJSmZkErhBlIYU0WnSr96LLDMll2eynlWlqTuc":["1. 思想・方針","最上位教育方針（成功・成長・満足）"],
-"1nsXOM4kJgrn-L4wLtZouV7_jNYM0m9PnFAey-_O-Yvw":["1. 思想・方針","成果に対する考え方・支援方針"],
-"1KaOnIrahvekQVLLSHPQN2zVIB_ZQ2PEXXy0lQLAxXBI":["1. 思想・方針","最終ゴール・提供価値"],
-"19d_4_iyFy29ZBRJ7dRpQb5EuYjNucCqPqvtazSyplbg":["1. 思想・方針","ゆうき式・トレーナー育成メソッド（思想・原理原則）"],
-"1dPQIUcOZW0BQ8GP9JFNTH9T5AILB2byBB7NDKIhXNtE":["1. 思想・方針","無形商材・コンテンツビジネス設計ナレッジ"],
-"1cX_s_AVmftWt5qaJQJWaNIrXoFLthH5gz6NLS0PWTrk":["2. 商品・価格","個別コンサル｜商品設計・運営ナレッジ"],
-"1oNuuRfr36Y09MPVmj04sjFU1EA-W30xVvSiO0Tew4UM":["2. 商品・価格","価値で選ばれる考え方"],
-"1DxKZ16G1gK8Jfa8Oa9FU0RUArjhvT3OIv0LbT57At04":["3. 集客","地上戦マーケティング・ナレッジ"],
-"1CumxYlf1718EVjufkHM53zPZGfkYweP5x7A4nruC6sc":["3. 集客","裕貴さんのPT事業｜顧客獲得戦略"],
-"1mdWhytZyRds1grhNDnQ8CPQIuGxvWBGkMHNxPcewuMU":["3. 集客","ストーリーローンチ台本（7日間）"],
-"1nqNop3CTNMg-8KewNGEL7HXNRtHkZE71oCIihmUqbak":["3. 集客","競合調査・検証"],
-"1hj-foI1rMcz1d34CsuHTePBnuSYlvfTgFO5ImWEIk2U":["3. 集客","LP用ナレッジ｜経営コンサル"],
-"1XDjlXX0OUBroAREjwdJBAX1O71FsZypgsbKLU-ZAdoA":["3. 集客","LP用ナレッジ｜PT ONLINE"],
-"1-vU76PVgVQfyX-L4_YIWOhD0OgRsSAotIlFFK9HpsFU":["3. 集客","LP用ナレッジ｜PT HYBRID"],
-"1GNid4Z0Xv_PTX7qGyDEeCf8yk1wWjMcuHBe8u3B6dY4":["3. 集客","LP用ナレッジ｜PT OFFLINE"],
-"1bJZgxCVsFoLkDdWK7AmFQfOymttxHAEzxf3wYyPnFEI":["3. 集客","YouTube運用代行向けパッケージ"],
-"1fWs1sRWL5Xlyq1JENJVJmxAeEnlooRafuq7doAwUuy0":["3. 集客","地上戦×Instagram 統合ナレッジ（最新版・台本と特典の正）"],
-"1Qkdiq8oR7aQmBLcTELVTSw-rDcguVvtegVMycLW4oMM":["3. 集客","トレーナー経営大学｜Instagram集客（マーケ博士の助言・記録）"],
-"1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg":["3. 集客","PT事業｜Instagramストーリーズ 毎日投稿のネタ帳"],
-"1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg":["3. 集客","法人・福祉施設の福利厚生パーソナル × SNS 実行計画"],
-"1oNau2wTA-BLHdtz9RjYsN8ZOiAUwvk1GP6tX14kaxcY":["3. 集客","写真素材カタログ（トレーナー活動の写真・使い分け）"],
-"1S7hE0WQYti0aoTI1E1O_e7jmrB5HwRWAcUaI6d5Ym-s":["4. セールス","セールス面談の基本方針（STEP1〜6）"],
-"1RLLCjRIV4UiBv9yTsGE__SD4mq1Ox4nC2XZqElq8tdw":["4. セールス","相談型セールス 実践マニュアル（STEP1〜8）"],
-"1WJQgixfufEpTsmuHUX7im0awlwd5I3rVw8Esit0MvWc":["4. セールス","コーチングによる成約力と紹介創出"],
-"1NrTmylmVOeyHLW4nHe_X-zu3UXtMiTye12fk4d5qGso":["4. セールス","人が動く仕組み（行動科学）"],
-"1N-ixlkzhSLVMKRDSgUOZReRcv0r2jeyIwWkNLyx84BA":["4. セールス","営業資料（スライド）最新版の解説"],
-"1tt5t3M_mUjjt1iFb6SxLzox8kQWseehCslgdNk4cBGA":["5. 受講生運営・教材","成果最大化フレームワーク"],
-"1ROc3LctGoJWbSUU1nbghCyZ7plhSByLrqHJWAiEbFrc":["5. 受講生運営・教材","受講の進め方（はじめに）とカリキュラムを分かりやすくした変更の記録"],
-"1jdp6-QjCZ6gW6fgiFA68MEPrXchrSGoo956KvOW4hT8":["5. 受講生運営・教材","学習テキスト 第0章｜人間力とコーチングマインド"],
-"1uCyAx2XZB35ylm_R9alDxlpxyUwSalo8VqQjJE-jP4c":["5. 受講生運営・教材","学習テキスト 第1章｜現在地分析・目標設定"],
-"1LO7nKVCDR-BiYRXPoUV7QdZ452Fh-NQe-kouM3oD7Ls":["5. 受講生運営・教材","学習テキスト 第2章｜ターゲット・商品・利益設計"],
-"1W-Je0mGsXT5nmeLqNHTM41kMaQN7mbb6o6ZNGKVp65A":["5. 受講生運営・教材","学習テキスト 第3章｜顧客接点・受け皿・相談導線"],
-"1v6hrCZGA8rrgi2yB0xo68Hz4RaNy2hF9RMrfJhyR2VI":["5. 受講生運営・教材","学習テキスト 第4章｜個別相談・ヒアリング"],
-"1FWr98hx7TRAV9NMgsnpsistQE3zH08cy4Jh3zOGaglA":["5. 受講生運営・教材","学習テキスト 第5章｜提案・成約・フォローアップ"],
-"1y5zFI4qH5uOkpFwDWCx-qCRomCemnLonH1SlqTSdt8k":["5. 受講生運営・教材","学習テキスト 第6章｜顧客対応・成果管理"],
-"1dzyAz7-LTxC1YYw5UrDXx7wcXNTwcC1Dyu4mblNi3bs":["5. 受講生運営・教材","学習テキスト 第7章｜継続・紹介設計"],
-"1boEqavYzr01rraHdn3Vwj-DU4O9_qOgyhxWXcnvHgkU":["5. 受講生運営・教材","学習テキスト 第8章｜数値分析・改善・自走化"],
-"1L12bFdDYWmeATAwqLxw5TmYWjRN8I7XeHmlgZdE36h0":["5. 受講生運営・教材","学習テキスト 第9章｜SNS上の見せ方・信用設計"],
-"1h2dY9qzjzj2z_Ams5BiG4caJGunh6T_Oh64qAdt4sWI":["5. 受講生運営・教材","学習テキスト 第10章｜SNSから相談までの導線"],
-"1j_tajpCqyPA3cbqyWzVFYOp30O_mf1TF-scRt2xCE0o":["5. 受講生運営・教材","タスク別教材（講師用ガイド）第1〜8章"],
-"1fAB1kp8k17nD_kIM4QQAoYnVd66p10EatTH99fGbcV4":["5. 受講生運営・教材","提出ワークシートテンプレート一覧"],
-"1BLS4NEf-LDyW3abg_BTDTcECfgbA0jEGBTy5jHymrVI":["6. AI・コンサル用の元ネタ","PT経営コンサル・マスターナレッジ（全32章）"],
-"1oHaB05DSHIgaPyPNl5mIMqj7mjBlfbZncHlC91l9mXE":["6. AI・コンサル用の元ネタ","PT経営コンサル完全ナレッジ（コーチング61章）"],
-"1q_LmuRFRI-m7whvCD9a7kFi9B_e64La1PZqZMoqRSdY":["6. AI・コンサル用の元ネタ","トレーナー向け経営ナレッジ（A-1〜50）"],
-"1dMe0NE58_IN65mBxGhonbfctX9rWTgP147F0WkK6kZ4":["6. AI・コンサル用の元ネタ","お客様向けトレーニングナレッジ（B-1〜50）"],
-"1bT1SzB8on30TF-hGMdrLb6Pcaq1_1Zf1wsRmKW8tQB4":["6. AI・コンサル用の元ネタ","実体験をコンサル事業に変える方法（第二収益源）"],
-"1jgcwNnNK_1pptmjojMSorvir3YDa53VcHtQorjg_qOU":["6. AI・コンサル用の元ネタ","想定FAQ集"],
-"1mddCkRDM1O3IsO9pfClqcazGa0WJV_duSOexFRF-im8":["6. AI・コンサル用の元ネタ","ローンチ実行トラッカー"],
-"1EqUpWj73T11-0lLzTt6Q0QEFhaYrKiQwFabs2Z21hqM":["7. 外部の意見","おさるさん発信ナレッジ集"],
-"1YOTIz_2PaPsic1fP3ilv7yWxLWCVMWNjpqcUi0cWi8E":["7. 外部の意見","マーケ博士フィードバック集"],
-"1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg":["7. 外部の意見","マーケ博士コミュニティQ&A集（Slack・匿名化）"],
-"1si_U3DV7OiSlFOCiX6uzMaKDJlGGuI7Y1n9Zt1Q6qtY":["8. 経営判断・中長期","意思決定プロトコル"],
-"1zF0z3mUBLXsAqnemTfaw_b3hsHOo7zxAismD9Wq3HF8":["8. 経営判断・中長期","5年成長ロードマップ（年収10億円）"],
-"1Z45LO63kgwM4FcQhbAU6YyXsv3uyuo7d5vtrTUiLdIU":["8. 経営判断・中長期","裕貴さんの他事業への関与"],
-"1fQ1d_o2UEx2AfcMYUcT2jUSVcWWi-S3v_8YBwDRZjLA":["8. 経営判断・中長期","講座販売の今後の戦略（非稼ぐ系の流れ・調査メモ）"],
-"1LG3lAtgaIhKfCWUTpx9ofMHZMAqCxaKba54Io3jBHf0":["8. 経営判断・中長期","仕組み化フレームワーク"],
-"15g3de-f1J9XcYXZYAgxX4gnPrzEDfbOKCorZlNsiVAM":["9. 技術教材","技術教材 README"],
-"1JXAeUhHZxfd-iFQvgNBtUIfXq95rpza3s1SCWP8zW9M":["9. 技術教材","原本の索引（全12講義）"],
-"1ITfMOx2oFbb0g0JJ7W55hUwHRE2o8CyqcWP8ktT3RIs":["9. 技術教材","カリキュラムマップ"],
-"141wk8C-wKRYbmZ7aBdtmkwv77fKupfGu41BrJsAWpZQ":["9. 技術教材","原本の誤り・修正済み表現一覧"],
-"1DaZ6r9zDaeQw0hh3tK79gRbPbIA2ekSKjWrNJooe-3o":["9. 技術教材","YouTube動画企画パッケージ（NEOS Plus）"],
-"1UgOtwRzMDTeC_0OSub_O5GCjZrVaXfOVonKZvfeSWa0":["9. 技術教材","講義設計案 A1（NEOS Plus・パーソナルトレーニング）"],
-"1-YQZJ2-90Adf84j1IziA5mFQDZJupIxWmFveBHxgVII":["9. 技術教材","マスターナレッジ（東洋医学×トレーニング×コンディショニング）｜索引と照合メモ"]
+"1RgUgitP5FzrpS-xRRfoaZvi9ea0F8dWfslKEULyndr4": [
+"0. 索引",
+"索引（CLAUDE.md）"
+],
+"16hJxmg3ow0sXo_MiWXxS2Gi17wCjr4uIophOXMXmmXs": [
+"0. 索引",
+"共有ドライブの運用ルール・同期対応表"
+],
+"1Q0l6loDFQ8EUXi7Qbigzl3YUNitohdtFUxubdjXBM6c": [
+"1. 思想・方針",
+"人間力を土台とした自立型経営力育成メソッド"
+],
+"1LGOsdqJSmZkErhBlIYU0WnSr96LLDMll2eynlWlqTuc": [
+"1. 思想・方針",
+"最上位教育方針（成功・成長・満足）"
+],
+"1nsXOM4kJgrn-L4wLtZouV7_jNYM0m9PnFAey-_O-Yvw": [
+"1. 思想・方針",
+"成果に対する考え方・支援方針"
+],
+"1KaOnIrahvekQVLLSHPQN2zVIB_ZQ2PEXXy0lQLAxXBI": [
+"1. 思想・方針",
+"最終ゴール・提供価値"
+],
+"19d_4_iyFy29ZBRJ7dRpQb5EuYjNucCqPqvtazSyplbg": [
+"1. 思想・方針",
+"ゆうき式・トレーナー育成メソッド（思想・原理原則）"
+],
+"1dPQIUcOZW0BQ8GP9JFNTH9T5AILB2byBB7NDKIhXNtE": [
+"1. 思想・方針",
+"無形商材・コンテンツビジネス設計ナレッジ"
+],
+"1cX_s_AVmftWt5qaJQJWaNIrXoFLthH5gz6NLS0PWTrk": [
+"2. 商品・価格",
+"個別コンサル｜商品設計・運営ナレッジ"
+],
+"1oNuuRfr36Y09MPVmj04sjFU1EA-W30xVvSiO0Tew4UM": [
+"2. 商品・価格",
+"価値で選ばれる考え方"
+],
+"1DxKZ16G1gK8Jfa8Oa9FU0RUArjhvT3OIv0LbT57At04": [
+"3. 集客",
+"地上戦マーケティング・ナレッジ"
+],
+"1CumxYlf1718EVjufkHM53zPZGfkYweP5x7A4nruC6sc": [
+"3. 集客",
+"裕貴さんのPT事業｜顧客獲得戦略"
+],
+"1mdWhytZyRds1grhNDnQ8CPQIuGxvWBGkMHNxPcewuMU": [
+"3. 集客",
+"ストーリーローンチ台本（7日間）"
+],
+"1nqNop3CTNMg-8KewNGEL7HXNRtHkZE71oCIihmUqbak": [
+"3. 集客",
+"競合調査・検証"
+],
+"1hj-foI1rMcz1d34CsuHTePBnuSYlvfTgFO5ImWEIk2U": [
+"3. 集客",
+"LP用ナレッジ｜経営コンサル"
+],
+"1XDjlXX0OUBroAREjwdJBAX1O71FsZypgsbKLU-ZAdoA": [
+"3. 集客",
+"LP用ナレッジ｜PT ONLINE"
+],
+"1-vU76PVgVQfyX-L4_YIWOhD0OgRsSAotIlFFK9HpsFU": [
+"3. 集客",
+"LP用ナレッジ｜PT HYBRID"
+],
+"1GNid4Z0Xv_PTX7qGyDEeCf8yk1wWjMcuHBe8u3B6dY4": [
+"3. 集客",
+"LP用ナレッジ｜PT OFFLINE"
+],
+"1bJZgxCVsFoLkDdWK7AmFQfOymttxHAEzxf3wYyPnFEI": [
+"3. 集客",
+"YouTube運用代行向けパッケージ"
+],
+"1fWs1sRWL5Xlyq1JENJVJmxAeEnlooRafuq7doAwUuy0": [
+"3. 集客",
+"地上戦×Instagram 統合ナレッジ（最新版・台本と特典の正）"
+],
+"1Qkdiq8oR7aQmBLcTELVTSw-rDcguVvtegVMycLW4oMM": [
+"3. 集客",
+"トレーナー経営大学｜Instagram集客（マーケ博士の助言・記録）"
+],
+"1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg": [
+"3. 集客",
+"PT事業｜Instagramストーリーズ 毎日投稿のネタ帳"
+],
+"1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg": [
+"3. 集客",
+"法人・福祉施設の福利厚生パーソナル × SNS 実行計画"
+],
+"1oNau2wTA-BLHdtz9RjYsN8ZOiAUwvk1GP6tX14kaxcY": [
+"3. 集客",
+"写真素材カタログ（トレーナー活動の写真・使い分け）"
+],
+"1S7hE0WQYti0aoTI1E1O_e7jmrB5HwRWAcUaI6d5Ym-s": [
+"4. セールス",
+"セールス面談の基本方針（STEP1〜6）"
+],
+"1RLLCjRIV4UiBv9yTsGE__SD4mq1Ox4nC2XZqElq8tdw": [
+"4. セールス",
+"相談型セールス 実践マニュアル（STEP1〜8）"
+],
+"1WJQgixfufEpTsmuHUX7im0awlwd5I3rVw8Esit0MvWc": [
+"4. セールス",
+"コーチングによる成約力と紹介創出"
+],
+"1NrTmylmVOeyHLW4nHe_X-zu3UXtMiTye12fk4d5qGso": [
+"4. セールス",
+"人が動く仕組み（行動科学）"
+],
+"1N-ixlkzhSLVMKRDSgUOZReRcv0r2jeyIwWkNLyx84BA": [
+"4. セールス",
+"営業資料（スライド）最新版の解説"
+],
+"1tt5t3M_mUjjt1iFb6SxLzox8kQWseehCslgdNk4cBGA": [
+"5. 受講生運営・教材",
+"成果最大化フレームワーク"
+],
+"1ROc3LctGoJWbSUU1nbghCyZ7plhSByLrqHJWAiEbFrc": [
+"5. 受講生運営・教材",
+"受講の進め方（はじめに）とカリキュラムを分かりやすくした変更の記録"
+],
+"1jdp6-QjCZ6gW6fgiFA68MEPrXchrSGoo956KvOW4hT8": [
+"5. 受講生運営・教材",
+"学習テキスト 第0章｜人間力とコーチングマインド"
+],
+"1uCyAx2XZB35ylm_R9alDxlpxyUwSalo8VqQjJE-jP4c": [
+"5. 受講生運営・教材",
+"学習テキスト 第1章｜現在地分析・目標設定"
+],
+"1LO7nKVCDR-BiYRXPoUV7QdZ452Fh-NQe-kouM3oD7Ls": [
+"5. 受講生運営・教材",
+"学習テキスト 第2章｜ターゲット・商品・利益設計"
+],
+"1W-Je0mGsXT5nmeLqNHTM41kMaQN7mbb6o6ZNGKVp65A": [
+"5. 受講生運営・教材",
+"学習テキスト 第3章｜顧客接点・受け皿・相談導線"
+],
+"1v6hrCZGA8rrgi2yB0xo68Hz4RaNy2hF9RMrfJhyR2VI": [
+"5. 受講生運営・教材",
+"学習テキスト 第4章｜個別相談・ヒアリング"
+],
+"1FWr98hx7TRAV9NMgsnpsistQE3zH08cy4Jh3zOGaglA": [
+"5. 受講生運営・教材",
+"学習テキスト 第5章｜提案・成約・フォローアップ"
+],
+"1y5zFI4qH5uOkpFwDWCx-qCRomCemnLonH1SlqTSdt8k": [
+"5. 受講生運営・教材",
+"学習テキスト 第6章｜顧客対応・成果管理"
+],
+"1dzyAz7-LTxC1YYw5UrDXx7wcXNTwcC1Dyu4mblNi3bs": [
+"5. 受講生運営・教材",
+"学習テキスト 第7章｜継続・紹介設計"
+],
+"1boEqavYzr01rraHdn3Vwj-DU4O9_qOgyhxWXcnvHgkU": [
+"5. 受講生運営・教材",
+"学習テキスト 第8章｜数値分析・改善・自走化"
+],
+"1L12bFdDYWmeATAwqLxw5TmYWjRN8I7XeHmlgZdE36h0": [
+"5. 受講生運営・教材",
+"学習テキスト 第9章｜SNS上の見せ方・信用設計"
+],
+"1h2dY9qzjzj2z_Ams5BiG4caJGunh6T_Oh64qAdt4sWI": [
+"5. 受講生運営・教材",
+"学習テキスト 第10章｜SNSから相談までの導線"
+],
+"1j_tajpCqyPA3cbqyWzVFYOp30O_mf1TF-scRt2xCE0o": [
+"5. 受講生運営・教材",
+"タスク別教材（講師用ガイド）第1〜8章"
+],
+"1fAB1kp8k17nD_kIM4QQAoYnVd66p10EatTH99fGbcV4": [
+"5. 受講生運営・教材",
+"提出ワークシートテンプレート一覧"
+],
+"1BLS4NEf-LDyW3abg_BTDTcECfgbA0jEGBTy5jHymrVI": [
+"6. AI・コンサル用の元ネタ",
+"PT経営コンサル・マスターナレッジ（全32章）"
+],
+"1oHaB05DSHIgaPyPNl5mIMqj7mjBlfbZncHlC91l9mXE": [
+"6. AI・コンサル用の元ネタ",
+"PT経営コンサル完全ナレッジ（コーチング61章）"
+],
+"1q_LmuRFRI-m7whvCD9a7kFi9B_e64La1PZqZMoqRSdY": [
+"6. AI・コンサル用の元ネタ",
+"トレーナー向け経営ナレッジ（A-1〜50）"
+],
+"1dMe0NE58_IN65mBxGhonbfctX9rWTgP147F0WkK6kZ4": [
+"6. AI・コンサル用の元ネタ",
+"お客様向けトレーニングナレッジ（B-1〜50）"
+],
+"1bT1SzB8on30TF-hGMdrLb6Pcaq1_1Zf1wsRmKW8tQB4": [
+"6. AI・コンサル用の元ネタ",
+"実体験をコンサル事業に変える方法（第二収益源）"
+],
+"1jgcwNnNK_1pptmjojMSorvir3YDa53VcHtQorjg_qOU": [
+"6. AI・コンサル用の元ネタ",
+"想定FAQ集"
+],
+"1mddCkRDM1O3IsO9pfClqcazGa0WJV_duSOexFRF-im8": [
+"6. AI・コンサル用の元ネタ",
+"ローンチ実行トラッカー"
+],
+"1EqUpWj73T11-0lLzTt6Q0QEFhaYrKiQwFabs2Z21hqM": [
+"7. 外部の意見",
+"おさるさん発信ナレッジ集"
+],
+"1YOTIz_2PaPsic1fP3ilv7yWxLWCVMWNjpqcUi0cWi8E": [
+"7. 外部の意見",
+"マーケ博士フィードバック集"
+],
+"1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg": [
+"7. 外部の意見",
+"マーケ博士コミュニティQ&A集（Slack・匿名化）"
+],
+"1si_U3DV7OiSlFOCiX6uzMaKDJlGGuI7Y1n9Zt1Q6qtY": [
+"8. 経営判断・中長期",
+"意思決定プロトコル"
+],
+"1zF0z3mUBLXsAqnemTfaw_b3hsHOo7zxAismD9Wq3HF8": [
+"8. 経営判断・中長期",
+"5年成長ロードマップ（年収10億円）"
+],
+"1Z45LO63kgwM4FcQhbAU6YyXsv3uyuo7d5vtrTUiLdIU": [
+"8. 経営判断・中長期",
+"裕貴さんの他事業への関与"
+],
+"1fQ1d_o2UEx2AfcMYUcT2jUSVcWWi-S3v_8YBwDRZjLA": [
+"8. 経営判断・中長期",
+"講座販売の今後の戦略（非稼ぐ系の流れ・調査メモ）"
+],
+"1LG3lAtgaIhKfCWUTpx9ofMHZMAqCxaKba54Io3jBHf0": [
+"8. 経営判断・中長期",
+"仕組み化フレームワーク"
+],
+"15g3de-f1J9XcYXZYAgxX4gnPrzEDfbOKCorZlNsiVAM": [
+"9. 技術教材",
+"技術教材 README"
+],
+"1JXAeUhHZxfd-iFQvgNBtUIfXq95rpza3s1SCWP8zW9M": [
+"9. 技術教材",
+"原本の索引（全12講義）"
+],
+"1ITfMOx2oFbb0g0JJ7W55hUwHRE2o8CyqcWP8ktT3RIs": [
+"9. 技術教材",
+"カリキュラムマップ"
+],
+"141wk8C-wKRYbmZ7aBdtmkwv77fKupfGu41BrJsAWpZQ": [
+"9. 技術教材",
+"原本の誤り・修正済み表現一覧"
+],
+"1DaZ6r9zDaeQw0hh3tK79gRbPbIA2ekSKjWrNJooe-3o": [
+"9. 技術教材",
+"YouTube動画企画パッケージ（NEOS Plus）"
+],
+"1UgOtwRzMDTeC_0OSub_O5GCjZrVaXfOVonKZvfeSWa0": [
+"9. 技術教材",
+"講義設計案 A1（NEOS Plus・パーソナルトレーニング）"
+],
+"1-YQZJ2-90Adf84j1IziA5mFQDZJupIxWmFveBHxgVII": [
+"9. 技術教材",
+"マスターナレッジ（東洋医学×トレーニング×コンディショニング）｜索引と照合メモ"
+],
+"1oqaI8v6pHoEUlSQfVjIYJKf1mCZsSdnEcPIp9LqvNlI": [
+"0. 索引",
+"Museとの受け渡しの使い方（受け渡しフォルダ）"
+]
 }

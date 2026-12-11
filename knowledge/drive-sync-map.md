@@ -9,6 +9,7 @@
 - Googleドキュメントの更新は、Docs APIで該当箇所だけを書き換える（全文を作り直すとドキュメントのID・リンクが変わってしまうため、作り直しはしない）。
 - 新しいナレッジファイルを作ったら、共有フォルダにGoogleドキュメントとして追加し、目次スプレッドシートに1行追加する。
 - **ナレッジ全文スプレッドシート（Muse・AIが読む用、2026-12-11新設）**：https://docs.google.com/spreadsheets/d/13MdB7OcKh65Kpl-d4ICmy-ZO7pK-pzJmAYB9ZuUsU9M/edit 。裕貴さんのAI（Muse）はClaude Codeと直接つながらず、スプレッドシートしか読めないため、リポジトリの全ナレッジ（.md／.csv、アプリのREADMEは除く）の本文を1つに入れたもの。タブ：使い方／資料一覧／全文（1行＝1つの章・節、本文は1セル3万字までで分割）。**ナレッジを更新した作業の最後に作り直す**。手順：①`/usr/bin/python3 tools/build_knowledge_all_sheet.py <日付> <スクラッチパッド>/knowledge_all.xlsx`、②Googleドライブの create_file に sha256 のファイル参照で渡し、共有フォルダに一時ファイルとして変換アップロード、③Sheetsの copy_sheet_to_another_spreadsheet で3タブを上の固定IDのシートにコピー、④古い3タブを消してタブ名を「使い方／資料一覧／全文」に戻す、⑤一時ファイルをゴミ箱へ、⑥目次の最終更新日を更新。リンク（ID）を変えないため③④の方式にする（ドライブの接続では既存ファイルの中身を差し替えられない）。新しい資料を足したら`tools/knowledge_all_sheet_names.json`に「ドキュメントID→[カテゴリ, 資料名]」を1行足す。
+- **Museからの受け渡しフォルダ（2026-12-11新設）**：https://drive.google.com/drive/folders/1Aim55Ji_CQjH1vLjR--FR14xLS9YGCFm （共有フォルダの中）。Museで作ったものはここに置いてもらい、Claudeは**作業を始めるたびにこのフォルダを確認**し、既存のナレッジと照らし合わせてから正本に取り込む。取り込んだものは`knowledge/muse-handoff-guide.md`末尾の「取り込み記録」に書く。中の「00_このフォルダの使い方（Museへ）」が対応するGoogleドキュメント。
 - 水流さんがGoogleドキュメント側で直接編集した場合は、その内容をリポジトリ側にも取り込む（取り込む前に既存の決定事項と矛盾しないか確認する）。
 
 ## 共有フォルダ・目次
@@ -36,6 +37,7 @@
 | knowledge/course-sales-future-strategy.md | 1fQ1d_o2UEx2AfcMYUcT2jUSVcWWi-S3v_8YBwDRZjLA |
 | knowledge/systematization-framework.md | 1LG3lAtgaIhKfCWUTpx9ofMHZMAqCxaKba54Io3jBHf0 |
 | technical-materials/master-knowledge-index.md | 1-YQZJ2-90Adf84j1IziA5mFQDZJupIxWmFveBHxgVII |
+| knowledge/muse-handoff-guide.md | 1oqaI8v6pHoEUlSQfVjIYJKf1mCZsSdnEcPIp9LqvNlI |
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
