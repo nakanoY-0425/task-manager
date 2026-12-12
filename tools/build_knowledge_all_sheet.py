@@ -13,7 +13,7 @@ m['knowledge/drive-sync-map.md']='16hJxmg3ow0sXo_MiWXxS2Gi17wCjr4uIophOXMXmmXs'
 import json
 toc=json.load(open(REPO+'/tools/knowledge_all_sheet_names.json',encoding='utf-8'))  # docid -> [cat,name]
 files=subprocess.check_output(['git','-C',REPO,'-c','core.quotepath=off','ls-files'],text=True).split('\n')
-files=[f for f in files if (f.endswith('.md') or f.endswith('.csv')) and f!='README.md']
+files=[f for f in files if (f.endswith('.md') or f.endswith('.csv')) and f!='README.md' and not f.startswith('.claude/')]  # .claude/skills（QMPSS等の有料講座の中身）は共有シートに入れない
 # 技術教材の原本の本文（PDFから取り出した文字）も入れる。誤りの直しは『原本の誤り・修正済み表現一覧』が正
 TXT_DIR='technical-materials/source/extracted_text/'
 txts=sorted([f for f in subprocess.check_output(['git','-C',REPO,'-c','core.quotepath=off','ls-files',TXT_DIR],text=True).split('\n') if f.endswith('.txt')],

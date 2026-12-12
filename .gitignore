@@ -23,3 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 deliverables/
+
+# 有料講座（QMPSS）のスキル。公開リポジトリのため、GitHubに上げない（2026-12-12）
+.claude/skills/qmpss-*/
