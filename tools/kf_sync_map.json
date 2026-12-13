@@ -1,16 +1,16 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "039b4677-ed79-4960-9170-9dc119fe37af",
-   "sha256": "1addc7a22df3eadc363c5bd8550d3bdc4621e7bbd14e8a0197e2805a0e52282c"
+   "file_id": "ac8e72a3-976d-4b91-9bc8-74d7d8f0342b",
+   "sha256": "1ce025f985af4226c7414768d8163e73bf681e2f44c518ef4a58d86b41138a7e"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
    "sha256": "e79ceed524f1656fe5c2f51ba6b139fdd562d1dbc78c08630aed22d71c519fb9"
   },
   "knowledge/ai-navigation-agents.md": {
-   "file_id": "09412dd9-b8eb-40f3-8b95-c4a300acfc73",
-   "sha256": "075548c6b132f012c87970f259b41e6e162cce1c9342a8bd1ddce0af2b2d1f0a"
+   "file_id": "52f4af97-440f-4bbf-8f1e-cf88c68ddf4f",
+   "sha256": "f05fc96c17ddf5205f0d04dabd7b741e06a225099d43b1db49045cad68e1017b"
   },
   "knowledge/behavioral-design-knowledge.md": {
    "file_id": "037bd8fe-83f7-43ce-890a-9d0a6207f658",
@@ -49,8 +49,8 @@
    "sha256": "36779ab60d530094a90384373d54bab8b132224d25152af8a1587cbd83aba6b1"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "907c0690-198f-4690-a5e8-410f44a54f12",
-   "sha256": "31280602040205807276bbc121e20b8379ee19af4c21d4312227c223944fabe5"
+   "file_id": "1700b1e4-5166-4b45-b806-5d28194c68d7",
+   "sha256": "61ee8e423abe066f4aa70fc493503e31464fbd3728c48f4c1a21115e33c6617b"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
@@ -97,8 +97,16 @@
    "sha256": "e246a38bfb46b0993d20719ea7651cafd70fcf7ecacf2bfecef9852ef335cdda"
   },
   "knowledge/muse-handoff-guide.md": {
-   "file_id": "5f013157-5f58-42b7-868e-ddedfea3b0ac",
-   "sha256": "5c492681f215da3467205c578cb7a496eec471ec85007ad8a359d4405daa86f9"
+   "file_id": "df24f95f-4d01-4196-a62c-6b62a736dc09",
+   "sha256": "fc3b9903b848c3158ff1b38da5a05262ee4805e83be34f255bfd1760aa7e8136"
+  },
+  "knowledge/navi-business-judgment.md": {
+   "file_id": "566efa79-619a-471a-a022-1432a9d0dff1",
+   "sha256": "860aed52fb0d4815a5e28d0fc1935e819e361202568e9db6942da4fb842dc8ce"
+  },
+  "knowledge/navi-judgment-patterns.md": {
+   "file_id": "f3acc68e-fc2f-4080-9e30-4ee03e09c12f",
+   "sha256": "2d9b7bf5a0cfd620c003afb8312f29ab62ea4c06b54174c792c00cd1ca4c967a"
   },
   "knowledge/osaru-insights.md": {
    "file_id": "e6147a75-494f-48dc-98a8-a1e0a365f3c7",
@@ -264,9 +272,17 @@
    "file_id": "5c66d43d-dac8-4cff-8b16-4380ff00e150",
    "sha256": "73edfb101bf2f070d2ebd3521fac05c7975804d01a6b61798c711851e2cff59d"
   },
+  "technical-materials/manual-resistance-system.md": {
+   "file_id": "835b5607-5a81-4bf5-b932-c3f6a84d1ffe",
+   "sha256": "e2690c46e5c2ce245658e0607cd0041e9d6a0e91602f5efd54bf96e8270c5967"
+  },
   "technical-materials/master-knowledge-index.md": {
-   "file_id": "a2ac583e-4824-4abc-93a3-1102fc6e440a",
-   "sha256": "5408ee4bae25977f199ab462e3c6a44071e467abac8aba32eb1c614ab383f8df"
+   "file_id": "9dd3eda5-03fb-459d-8a2e-ec445e92a955",
+   "sha256": "1f85f88a3122cdd79ad71a063c8e4c5f433d7e1361f81ca0da384cef72cdfb7d"
+  },
+  "technical-materials/navi-body-judgment.md": {
+   "file_id": "e20495f0-936b-4d1e-9ca8-23a18b6d7f6b",
+   "sha256": "8d4ffeea6d30fa5fa90a2349ecca255d70a6857739800f0090085a719642ca40"
   },
   "technical-materials/source_inventory.md": {
    "file_id": "eeff7e8c-df8f-4f3d-b89c-0539d9176e7a",
