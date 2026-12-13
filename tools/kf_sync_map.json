@@ -1,16 +1,16 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "d48a1165-383c-4ed0-b627-3d4da5686fd1",
-   "sha256": "b2552e0db90bd999bea6aa03dc8f82fc129573218926d242b4ce5735d2f53d11"
+   "file_id": "1ebc6a7e-82f2-4285-b08b-536358c0a62e",
+   "sha256": "e197c57faef84bcb1c136fdab7083caa5bb0e6a4c038bb6cc7b7b12193331b0f"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
    "sha256": "e79ceed524f1656fe5c2f51ba6b139fdd562d1dbc78c08630aed22d71c519fb9"
   },
   "knowledge/ai-navigation-agents.md": {
-   "file_id": "450bed49-e5eb-4f91-ac37-42a3a7ea3bfc",
-   "sha256": "6f3492d089da81509e64d56531857faa1e56570b1150f3e437939c9129aed76d"
+   "file_id": "58b88d62-e73a-422e-b534-59a4e4100974",
+   "sha256": "ce316c29520c2c5d9f2d9578c92592fea35fb4ec4bd2e9a0bfa5990c0d59871a"
   },
   "knowledge/behavioral-design-knowledge.md": {
    "file_id": "037bd8fe-83f7-43ce-890a-9d0a6207f658",
@@ -45,8 +45,8 @@
    "sha256": "e07abe24d7fcd81b8c33cd162e7c30b3ab5e0e3dd239144c224d832818223135"
   },
   "knowledge/discord-navi-setup-guide.md": {
-   "file_id": "f5b807e3-ddba-46a5-b105-f3226a2c8922",
-   "sha256": "405198131732c64a2d6a850202bd58a7397706a6b1b56202f2e2646fb7e95d5d"
+   "file_id": "d538feba-83bb-4c28-a1de-44bc96dd8e02",
+   "sha256": "2970fdde60b12960738c1e6ab70d275bde006c12d549d0580a8d3b8080e5a4d4"
   },
   "knowledge/drive-sync-map.md": {
    "file_id": "907c0690-198f-4690-a5e8-410f44a54f12",
@@ -205,8 +205,8 @@
    "sha256": "6d257ea5d6325279765e875f4e94ca90f25149e728bd1da8144efdbc3064fcf4"
   },
   "knowledge/study-materials/curriculum-guide.md": {
-   "file_id": "9d594232-ec6f-4646-a811-930fbf0934c8",
-   "sha256": "7f4b1b6e9859cf4361ad2a08432d6417dfa4cba9fe9527e2db7b61558f679d2a"
+   "file_id": "316c6c1b-d48e-4b30-8da6-33e79426e63e",
+   "sha256": "85fc7df5c0e179de61f5007ea05c0ed2719162ec39be4f9c12aefdb98e75d1b4"
   },
   "knowledge/study-materials/instructor-task-guides.md": {
    "file_id": "94844cc3-fd40-459e-b65d-3665495c0c07",
