@@ -9,7 +9,9 @@
 #   1. plan で一覧を出す（中身が変わったファイルと、まだ上げていないファイルだけが出る）
 #   2. 1件ずつ kf_knowledge create_upload（filename・content_type・size_bytes・front_matter・folder_id）
 #      → 返ってきた URL へ curl で PUT（Content-Type を同じにする）→ complete_upload
-#   3. 前に上げた写し（old_file_id）があれば kf_knowledge delete_file で消す（Claudeが作った写しなので消してよい）
+#   3. 前に上げた写し（old_file_id）があれば kf_knowledge delete_file で消す（Claudeが作った写しなので消してよい）。
+#      delete_file と update_file は If-Match（etag）が要る。etag は取り込み後に変わるので、list_files（folder_id 指定）で今の値を見てから渡す。
+#      update_file は応答に本文全体が返って重いので、古い写しの移動には使わない。
 #   4. done で記録 → tools/kf_sync_map.json をコミット
 # 有料講座（.claude/skills の QMPSS など）は上げない。技術教材の原本の本文（source/）も上げない。
 import hashlib, json, os, re, subprocess, sys
