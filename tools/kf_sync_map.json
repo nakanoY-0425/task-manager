@@ -1,16 +1,16 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "b92aa92c-7e5e-4789-b560-c60e5e35f23d",
-   "sha256": "04ee3bd719bdf8b9d9d0de5299048aa55bdacb79f3d268056015e48b797137fd"
+   "file_id": "0217de27-8a8c-46b0-9568-ab1b13593d58",
+   "sha256": "dac1488ac2f6797404e797bb66e11dc84f4f6dd0be0e909928943a8b514e4dad"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
    "sha256": "e79ceed524f1656fe5c2f51ba6b139fdd562d1dbc78c08630aed22d71c519fb9"
   },
   "knowledge/ai-navigation-agents.md": {
-   "file_id": "a3b9c593-db70-40ec-8929-5b71ac7630c5",
-   "sha256": "c4255265487dd148efa8fec687cd2747f0121da541b8e03c0805f03857e2d3a3"
+   "file_id": "450bed49-e5eb-4f91-ac37-42a3a7ea3bfc",
+   "sha256": "6f3492d089da81509e64d56531857faa1e56570b1150f3e437939c9129aed76d"
   },
   "knowledge/behavioral-design-knowledge.md": {
    "file_id": "037bd8fe-83f7-43ce-890a-9d0a6207f658",
@@ -265,8 +265,8 @@
    "sha256": "73edfb101bf2f070d2ebd3521fac05c7975804d01a6b61798c711851e2cff59d"
   },
   "technical-materials/master-knowledge-index.md": {
-   "file_id": "c8d6e8ff-b3e6-478a-af2d-73daded15cc2",
-   "sha256": "7f7410b08455dcb4dc9cbb03f68a6d8a5dfbd59e206e9e44a952ad1588175fe7"
+   "file_id": "a2ac583e-4824-4abc-93a3-1102fc6e440a",
+   "sha256": "5408ee4bae25977f199ab462e3c6a44071e467abac8aba32eb1c614ab383f8df"
   },
   "technical-materials/source_inventory.md": {
    "file_id": "eeff7e8c-df8f-4f3d-b89c-0539d9176e7a",
