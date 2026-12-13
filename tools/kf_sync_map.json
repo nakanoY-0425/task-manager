@@ -1,12 +1,16 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "bcf3590a-7fe5-41b6-bd8b-6e29f0ab9ff8",
-   "sha256": "8642ddc2b52d04066a5599935907737b7213b86ed8599c7674debc1762a69c32"
+   "file_id": "850554e2-c71f-4b5e-b84a-5fcb85bae02b",
+   "sha256": "43d32549a2f4fcca1d40fda5911c74563420f13df7135216880e6cebb49d44ee"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
    "sha256": "e79ceed524f1656fe5c2f51ba6b139fdd562d1dbc78c08630aed22d71c519fb9"
+  },
+  "knowledge/ai-navigation-agents.md": {
+   "file_id": "100380f1-390e-4c38-a400-526cfa738ea9",
+   "sha256": "33a1349cc5e313df5e2cd3c916f26c571834883eb2c30d8298c328537ed5fb7e"
   },
   "knowledge/behavioral-design-knowledge.md": {
    "file_id": "037bd8fe-83f7-43ce-890a-9d0a6207f658",
@@ -41,8 +45,8 @@
    "sha256": "e07abe24d7fcd81b8c33cd162e7c30b3ab5e0e3dd239144c224d832818223135"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "e47d3fb9-afab-4fe3-ac35-25f829266980",
-   "sha256": "3e6e47c9bec66f2e51481ed8765d178aee0200bf6d4515d45b7eb92a95fd1bb3"
+   "file_id": "86299d96-ee63-485e-a500-b128f0ac4b3e",
+   "sha256": "5ef1ca99ee59308b2f6300e7f6f2c6a1da38fad191ff7acf704696079db3fbbf"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
