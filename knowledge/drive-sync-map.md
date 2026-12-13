@@ -43,6 +43,7 @@
 | knowledge/discord-navi-setup-guide.md | 1X_1GUBZDIoQD0iSwJKOl5NPNKwwH2tYOxXep1EBIvow |
 | knowledge/navi-business-judgment.md | 1vt8QNRLlGUw7axnYn3tSbPy25wQaP5OMxUfnXr5f-uY |
 | knowledge/navi-judgment-patterns.md | 1t-0L5PGreHKSsPLjLuO9K_ksc3n21fF89YXW6JUAI0I |
+| knowledge/ai-navi-proposal.md | 1xbn0t4mB_5p00VzYK5CDA9eopv0_GLZWa16ZWZDulf0 |
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
