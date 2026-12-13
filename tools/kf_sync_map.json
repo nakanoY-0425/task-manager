@@ -1,0 +1,273 @@
+{
+ "files": {
+  "CLAUDE.md": {
+   "file_id": "4aa7036a-4ae9-4e5a-a67c-358240d1c43d",
+   "sha256": "fd51c5cd5635bc783edbe232bfb6c757b4ab1b4f9d534477b852e57de8fc719e"
+  },
+  "knowledge/5year-growth-roadmap-10oku.md": {
+   "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
+   "sha256": "e79ceed524f1656fe5c2f51ba6b139fdd562d1dbc78c08630aed22d71c519fb9"
+  },
+  "knowledge/behavioral-design-knowledge.md": {
+   "file_id": "037bd8fe-83f7-43ce-890a-9d0a6207f658",
+   "sha256": "0f904d19e034ee9ad2257c49f978a0ef6bb41bb7903c3643abea14c3537fcfdc"
+  },
+  "knowledge/client-training-knowledge-B.md": {
+   "file_id": "34fd508f-0f90-46ff-be70-85d007dd6354",
+   "sha256": "31f23198725b5b0dfdde7c67eccbae8768aacbd64784480a763376f2f92da355"
+  },
+  "knowledge/coaching-closing-referral-knowledge.md": {
+   "file_id": "33111e57-7181-41e4-9981-6c63bfbec077",
+   "sha256": "6651461ae5e8867099f160ef7da7e63afa114cb225dd888ca749a0f998068c0f"
+  },
+  "knowledge/consultative-sales-manual.md": {
+   "file_id": "a4e12427-7f79-4a6f-8478-84b135a042c7",
+   "sha256": "b5ccb76014dded321b2903244581c1c050b3d5556324ccf85b5c3f1cb9b9b0a8"
+  },
+  "knowledge/core-philosophy.md": {
+   "file_id": "11d24ab0-7e32-4b78-8051-076d8a12f40e",
+   "sha256": "68c73762ead7972ec8cfa5baa997514371b8bd4753c0479cd6680445074165b4"
+  },
+  "knowledge/corporate-wellness-and-sns-plan.md": {
+   "file_id": "caf3bdb6-492d-4136-ae6b-a769e7ae4a2b",
+   "sha256": "2baa0c267aa75758221e70e4df790ddaf13ab509a021ab0a11a556097db2e44a"
+  },
+  "knowledge/course-sales-future-strategy.md": {
+   "file_id": "2b288f7e-0240-48a3-b6b0-689a3c42e0b8",
+   "sha256": "76a37623403847929ceee47220ad769ae7afc982350250e3332bcbdc149f5132"
+  },
+  "knowledge/decision-making-protocol.md": {
+   "file_id": "898b3d6f-1842-499f-8ee2-58fbe50da116",
+   "sha256": "e07abe24d7fcd81b8c33cd162e7c30b3ab5e0e3dd239144c224d832818223135"
+  },
+  "knowledge/drive-sync-map.md": {
+   "file_id": "087146b4-8648-4142-9a88-11436498d3ce",
+   "sha256": "8fa04c9f0a5437d1f192190415e1a9eb09420bf8c202cb005f42195938f19fef"
+  },
+  "knowledge/education-principles.md": {
+   "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
+   "sha256": "446870eb2cb88783ea78c0fb9bde8b7e54305be617eecea8cc93b690d655e77c"
+  },
+  "knowledge/ground-game-marketing-knowledge.md": {
+   "file_id": "3d368b30-30a5-4bd6-a54f-83686bb151db",
+   "sha256": "1a4e5118f79ce5fa3abbf0b0b93569a5aaf24e171e7c4b91a8ef830dfd872528"
+  },
+  "knowledge/ground-game-x-instagram-integrated-knowledge.md": {
+   "file_id": "0c504c94-0de9-440a-b62b-8e7c22b2f548",
+   "sha256": "e6ad9c03431b2950cfe27e300e067be7d8ebbced7e1734a8c3b04fedf8b5eabe"
+  },
+  "knowledge/individual-consulting-product-design.md": {
+   "file_id": "d006aa45-d127-4e99-a08d-4361dc83c38e",
+   "sha256": "361afcaf5bd7e349d2a73dba4d0ed8e8eb1db5f7fbde457376adf3fcbe2ae904"
+  },
+  "knowledge/instagram-reel-advisor-feedback.md": {
+   "file_id": "c7ecbbc6-f5c2-4262-a253-68e4b587afab",
+   "sha256": "cb8cc65759d314f828d87e6d540dd809dde0b71d5c2c53b9e116b6e758c4fb9f"
+  },
+  "knowledge/intangible-product-design-knowledge.md": {
+   "file_id": "477c9eb3-6f08-45f2-92fb-88204ca665d6",
+   "sha256": "79d0012ec6f6b43ed3fd101362eb38e40478d7bf8abd7afe1e1ec857a1a3ab62"
+  },
+  "knowledge/lp-consulting-knowledge.md": {
+   "file_id": "b6455d7b-6d4f-4a5f-b23f-2a4d705e7d4c",
+   "sha256": "c4c629466e724bf78b1d9f58327c25b73404e657670702798849fab8e8f048bb"
+  },
+  "knowledge/lp-pt-hybrid-knowledge.md": {
+   "file_id": "49e74ab3-ab49-4a1d-bac0-2432f7c92d4c",
+   "sha256": "8005dd6972de3bbf5900e9aef6583559f9f88c0178b635e13f83e38851eb42f3"
+  },
+  "knowledge/lp-pt-offline-knowledge.md": {
+   "file_id": "8efe1f19-38d6-4018-9a64-1d02f3f3276e",
+   "sha256": "da3e69f13f52eba106c3c0316e3a488f67346ef3080211cec83a7bc58149240c"
+  },
+  "knowledge/lp-pt-online-knowledge.md": {
+   "file_id": "c22367cd-842a-48fd-88c1-af27bffcdad8",
+   "sha256": "cbc2f2be36bdbf81edf0770ef63ec654c773e99449598c29c5411a6b8f07d880"
+  },
+  "knowledge/marketing-hakase-feedback.md": {
+   "file_id": "a7e82f37-5474-4ae8-9688-084740ad19a4",
+   "sha256": "e246a38bfb46b0993d20719ea7651cafd70fcf7ecacf2bfecef9852ef335cdda"
+  },
+  "knowledge/muse-handoff-guide.md": {
+   "file_id": "5f013157-5f58-42b7-868e-ddedfea3b0ac",
+   "sha256": "5c492681f215da3467205c578cb7a496eec471ec85007ad8a359d4405daa86f9"
+  },
+  "knowledge/osaru-insights.md": {
+   "file_id": "e6147a75-494f-48dc-98a8-a1e0a365f3c7",
+   "sha256": "d0dd405a6e9801ca83dce3fa90a43136ef33e1a60c95fa98fffe019b128c99af"
+  },
+  "knowledge/other-business-engagements.md": {
+   "file_id": "e1dbe998-151c-4c30-bdea-221afc4b6753",
+   "sha256": "5610659dd8325fb9a4544691e63a18f3c3e856137a0700b97c7402759484ab03"
+  },
+  "knowledge/outcome-philosophy.md": {
+   "file_id": "ff681afc-7882-41c9-a5bc-a9e66ca2cd22",
+   "sha256": "316326a50174105e484b21148d5f937c4651021eb30c1de03f6e31f105d50e99"
+  },
+  "knowledge/photo-material-catalog.md": {
+   "file_id": "f306c494-30d8-4e56-9ed2-403c41c1b827",
+   "sha256": "6496310b97feabcca42be3ac3339305ce0c00f975d2f1be9801fbe27d6562e6a"
+  },
+  "knowledge/predicted-faq.md": {
+   "file_id": "c3c6eecf-08cd-4314-8439-d839a0ec30d7",
+   "sha256": "fb485d9140bb64df59adeee29ff49ea0f258a94f2aceda83645671832d75965f"
+  },
+  "knowledge/pricing-value-positioning-knowledge.md": {
+   "file_id": "369f87f9-1c4c-4076-9a16-255a79c46954",
+   "sha256": "5c7bd24ffbfa56f979ab539f1afd030abeae4685a81b6e43bf5001a79b22e69c"
+  },
+  "knowledge/program-goal-and-value.md": {
+   "file_id": "10b4bfbe-6f3f-4cce-a305-458f0b67db32",
+   "sha256": "676749547358f15169bebad8aff2401a147ba990449512297283efb608180dc9"
+  },
+  "knowledge/project-execution-tracker.md": {
+   "file_id": "882d2251-68da-41ba-9b27-fb4e49969ae6",
+   "sha256": "4955b1fe57f1236cb813a61cacce7acfb8a17074208ea29e2bea6cdb930c0f8d"
+  },
+  "knowledge/pt-coaching-marketing-knowledge.md": {
+   "file_id": "c3918ab6-5a75-4b6e-99d3-690794a03ccb",
+   "sha256": "795b0beb34acda32d70149e0d977bf6fed822a91435f04bafa22dd598d11f081"
+  },
+  "knowledge/pt-customer-acquisition-strategy.md": {
+   "file_id": "b45782fd-293d-40c6-98c0-32977eecd698",
+   "sha256": "167ff80f26c59fbe042720be431a5bd5fdb4eaddf87f05f85cd5ede9124a9bdc"
+  },
+  "knowledge/pt-instagram-story-ideas.md": {
+   "file_id": "bb0ce2f9-51db-4566-a68d-dac916d75b03",
+   "sha256": "14e0489ab9552f2c8c70e1909bda5eaf9ca0050272e5685f96b29c8a51bcb0e8"
+  },
+  "knowledge/sales-deck-latest.md": {
+   "file_id": "7c13d775-c0f2-41df-a660-6b2bd58f1aa2",
+   "sha256": "166c0b45daad1712e8b5b514c35ca58f117b331917eca089408a2b14bf1c9dd1"
+  },
+  "knowledge/sales-meeting-knowledge.md": {
+   "file_id": "b696f29e-fcc9-470a-8fbb-d663c0a4208c",
+   "sha256": "1e9814ee3ef0d9b4c0460a9d4d47afa0afcd1b3801bdd8811c85e875c682fbe4"
+  },
+  "knowledge/slack-community-qa-knowledge.md": {
+   "file_id": "4b17ba3b-db34-4b5a-8108-c8e01255e3b9",
+   "sha256": "fab2a228310d92623e72925a4e31d51b33c730efeef29eb3dad654f81061d071"
+  },
+  "knowledge/story-launch-script-7days.md": {
+   "file_id": "b7a44f6c-30b7-4fc7-bb75-84d33a3abf5b",
+   "sha256": "4922ad319f78a817bbabdfd87e9aa1ce9d6e4e55dda9c13cd58556083acc313c"
+  },
+  "knowledge/study-materials/chapter00.md": {
+   "file_id": "0da501a5-89a2-4bec-bbc2-e3e4e61af781",
+   "sha256": "b6069db94ba1c52a5f9c279134b48d11cba309b8eea1377d6765000f6a0ef65f"
+  },
+  "knowledge/study-materials/chapter01.md": {
+   "file_id": "a5dd6cc6-c28d-45ab-ae99-f253b43ffc89",
+   "sha256": "9df7bfb5c27a7f41d7ea5b1248210cf4d218d47e9600bf5fc9127463fc0e29db"
+  },
+  "knowledge/study-materials/chapter02.md": {
+   "file_id": "e75387c7-f77f-41ac-8202-e772f8c9f63a",
+   "sha256": "28db62c0b84139023c11fd28adf7196dcd09e1076860c402bc434b991848f32d"
+  },
+  "knowledge/study-materials/chapter03.md": {
+   "file_id": "4e989eae-63b9-4100-9cef-e1d7b6fa200b",
+   "sha256": "82b24453ea8a65e4ac1dd6e89083561ee9d8b581236361537e9549366c92f520"
+  },
+  "knowledge/study-materials/chapter04.md": {
+   "file_id": "9fcd824a-688b-4b96-b025-78eaeaa75b4a",
+   "sha256": "ff30195c4d37d5590c74ee5d5f6ff2ea82cec1fcf8589e93edf7a9b5980df315"
+  },
+  "knowledge/study-materials/chapter05.md": {
+   "file_id": "4e405d2c-0ecd-44d8-aaf6-d2b5c26792a0",
+   "sha256": "62b4abd910f7fccd179a01893edc071c5527d5bf83e546f07e7151f1187ce93c"
+  },
+  "knowledge/study-materials/chapter06.md": {
+   "file_id": "05c47825-a6d3-4ea0-b65d-2cc6c8b5b2bf",
+   "sha256": "af468d5e2d7678b51fd476af65c75575629bf0dbff3e71432030c455c8bd38d3"
+  },
+  "knowledge/study-materials/chapter07.md": {
+   "file_id": "337527bf-c6e5-4e15-8f9b-e1b9e589d10e",
+   "sha256": "7c1d33dedbecf7c6e07f6e631dbb5cf60d1f3e2cf253a144de31e1cf63381443"
+  },
+  "knowledge/study-materials/chapter08.md": {
+   "file_id": "508da14d-2024-45c6-b865-93e539c26e86",
+   "sha256": "d1b15d7f6b745422d753ed9e581fd17c50ebd377b6ca8caf483a346dfb66ef8f"
+  },
+  "knowledge/study-materials/chapter09.md": {
+   "file_id": "21fda086-4c36-4082-9298-ea6e6c41e4d3",
+   "sha256": "7570c930900962bc37646bd2d7e40019d54a7ce7a01dbd8f182557866ec447d2"
+  },
+  "knowledge/study-materials/chapter10.md": {
+   "file_id": "e5a16c55-a27d-427a-98d8-50c1a46f19dd",
+   "sha256": "6d257ea5d6325279765e875f4e94ca90f25149e728bd1da8144efdbc3064fcf4"
+  },
+  "knowledge/study-materials/curriculum-guide.md": {
+   "file_id": "9d594232-ec6f-4646-a811-930fbf0934c8",
+   "sha256": "7f4b1b6e9859cf4361ad2a08432d6417dfa4cba9fe9527e2db7b61558f679d2a"
+  },
+  "knowledge/study-materials/instructor-task-guides.md": {
+   "file_id": "94844cc3-fd40-459e-b65d-3665495c0c07",
+   "sha256": "e2e469f34b51f15e9fc0614e1f3ca233e42c0f81ad897f8a1fccc8f4b4d511db"
+  },
+  "knowledge/submission-worksheet-templates.md": {
+   "file_id": "3f9de802-7897-4603-9d21-68f211fda167",
+   "sha256": "16f99e69fa2df0b2015f215ebcf567b18983807fb070bcf7e9b490966a1078fd"
+  },
+  "knowledge/success-maximization-framework.md": {
+   "file_id": "c1b860be-82a7-4e92-8186-15468d42c23a",
+   "sha256": "a177a532a97f99e571c874e00d22967d80c7f2582e0cb5e0781e6454e50f98cb"
+  },
+  "knowledge/systematization-framework.md": {
+   "file_id": "1328a8f2-f5b9-4735-965b-195f9aac3218",
+   "sha256": "51fcdb3f16eea4d33080581ede7bc86e18ce374a5b2f5245fa266f6c19755062"
+  },
+  "knowledge/trainer-business-knowledge-A.md": {
+   "file_id": "3a8233cd-d759-460e-848f-35b65f902e26",
+   "sha256": "bbc90c2573447c861520026918f4615bd4040e7ad36260a21ffe29a6fa4d4590"
+  },
+  "knowledge/trainer-consulting-master-knowledge.md": {
+   "file_id": "dbf273e7-3a34-499f-8cd3-e232d4fae44f",
+   "sha256": "8bdadeed9727a9c92218bfd3f354215dec7008d97c62dc7044dcbd17b343b8b3"
+  },
+  "knowledge/trainer-consulting-second-revenue-knowledge.md": {
+   "file_id": "f2c3359d-2018-421d-a2ac-d15c22d42aff",
+   "sha256": "32df60645c8872f4d0a684e3fe26666cdbbc1b64f3d1c26d07e8807e0024e550"
+  },
+  "knowledge/trainer-keiei-daigaku-competitor-research.md": {
+   "file_id": "616f5d76-fc15-454c-86ea-0875615d5868",
+   "sha256": "86a77bec506dfcf2a0469167e2d4beed1f33d6f46c028c29f8240e3ed8d9ed6c"
+  },
+  "knowledge/trainer-method-principles-knowledge.md": {
+   "file_id": "febad374-bb39-4955-a468-6577c8d460bc",
+   "sha256": "e9b2a84c308c450a9e45b3cb5ee44746cc3057546c6897fa9ed609483d436da8"
+  },
+  "knowledge/youtube-agency-knowledge-package.md": {
+   "file_id": "be03f32a-5e0b-4a7f-a6ab-38a401fcff4b",
+   "sha256": "8cae5fda51149bd64d21f967387594abcccaf5620d420b691da530d24cf69848"
+  },
+  "technical-materials/README.md": {
+   "file_id": "7ac58212-35b6-437c-ba9d-4be8679db611",
+   "sha256": "1dc7aa85d0d07887bfe611818716531929100e6b2cd3cb03994c53b1c97ab288"
+  },
+  "technical-materials/curriculum_map.md": {
+   "file_id": "2ab1d893-5e1b-4af9-bc0b-d95157de2d12",
+   "sha256": "da477f0279f8cbaf3d1c8291cb2469d21a18421e225cc1f530c1daf69583a3c7"
+  },
+  "technical-materials/issues_for_review.md": {
+   "file_id": "b4c76c9f-2f5a-4dfc-a30e-deb62f957dc2",
+   "sha256": "c9fa46f5d21066e8d1092e542e5f34309b46fd17082586d98bb95ee63cec5bd7"
+  },
+  "technical-materials/lectures/A1-neos-plus-personal-training-draft.md": {
+   "file_id": "5c66d43d-dac8-4cff-8b16-4380ff00e150",
+   "sha256": "73edfb101bf2f070d2ebd3521fac05c7975804d01a6b61798c711851e2cff59d"
+  },
+  "technical-materials/master-knowledge-index.md": {
+   "file_id": "aa58c6d5-fbf6-45df-b0a9-70e121007781",
+   "sha256": "b47a19b5413d9fd68a03d4ae3d021f62eb78d652d54d6d289eba91ba9cab8de8"
+  },
+  "technical-materials/source_inventory.md": {
+   "file_id": "eeff7e8c-df8f-4f3d-b89c-0539d9176e7a",
+   "sha256": "12fe5da1bc419fc3c57423156d739e8f5a40377becf65855db22b8bb036f9b6b"
+  },
+  "technical-materials/youtube-video-knowledge-package.md": {
+   "file_id": "4728bf91-b337-42fe-a856-3d9fcd38c4c4",
+   "sha256": "0d4cfc9f3cb02f5981bc6a7cadfd35280b0ab8ec5ff80881a23e7abad9047809"
+  }
+ },
+ "folder_id": "8bc1cf99-f186-4e4f-bfb2-59668aa401d0"
+}

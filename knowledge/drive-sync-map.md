@@ -100,3 +100,10 @@
 
 ### 2026-12-01追加
 - パーソナルトレーナー向け 地上戦診断シート（旧名：7つの戦闘能力 診断シート、スプレッドシート）：1ESdnGMlcxqkkFqEZ34ySG-xiEKPhYwJIQAaoHz9Yq8g（対応する説明は knowledge/systematization-framework.md 11章）
+
+
+## ナレッジフォースのナレッジボックスへの同期（2026-12-13追加）
+- 置き場所：ナレッジフォース（トレーナー大学）の共有ナレッジボックス「00_最新ナレッジ（Claude Codeから自動同期）」。リポジトリのナレッジ（CLAUDE.md、knowledge/、technical-materials/ の.md。有料講座と原本の本文は除く）をそのまま写す。
+- 手順：`/usr/bin/python3 tools/sync_kf_knowledge.py plan` → 出てきたファイルを kf_knowledge の create_upload（名前・要約・使う場面を付ける）→ 返ってきたURLへ curl で PUT → complete_upload → 前の写しがあれば delete_file → `done <path> <file_id> <sha256>` で記録 → `tools/kf_sync_map.json` をコミット。
+- 保険：毎日19:46（日本時間）に予定タスク「ナレッジボックスの定期同期」がこのセッションに届き、同じ手順で差分を上げる。
+- 古い写し：同期前からあった写しは「99_旧版（自動同期前の写し・参照しない）」に移した（03_章別教材〈講師用〉のフォルダごと、Instagramフォルダの4件、01_ナレッジの第10章の1件）。01_ナレッジ・04・05はフォルダ名に注記を付けた。
