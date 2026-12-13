@@ -1,16 +1,16 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "be2e3c8d-d802-47a0-8a67-dd5713e5d18f",
-   "sha256": "f52e6e8df9e3f89814076553a82e38c925801e7f9b5ab1532d6cc84f6b8fc631"
+   "file_id": "2102638f-71d7-48d5-8b1c-e1dbbb74eed5",
+   "sha256": "b923c450d08fa8e2c65cb92c51ce921cd11065178216a3212d8e03dd96040872"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
    "sha256": "e79ceed524f1656fe5c2f51ba6b139fdd562d1dbc78c08630aed22d71c519fb9"
   },
   "knowledge/ai-navigation-agents.md": {
-   "file_id": "56d9918b-92e3-4c78-9873-b26cfdc072d8",
-   "sha256": "d64af7bd68f03def4c4356fa8485782c42052ad7b5090eab9853f16d79a81361"
+   "file_id": "7b12d96b-ea93-44c7-86bc-c67a5fa98ef7",
+   "sha256": "56a86308b99642efc88844e2f27050e2a721e97d28aa8a09e99c004209875c2e"
   },
   "knowledge/behavioral-design-knowledge.md": {
    "file_id": "037bd8fe-83f7-43ce-890a-9d0a6207f658",
@@ -44,9 +44,13 @@
    "file_id": "898b3d6f-1842-499f-8ee2-58fbe50da116",
    "sha256": "e07abe24d7fcd81b8c33cd162e7c30b3ab5e0e3dd239144c224d832818223135"
   },
+  "knowledge/discord-navi-setup-guide.md": {
+   "file_id": "0cd93d10-25a2-47b0-b642-0b4810d757ca",
+   "sha256": "58d17077538ccc0f711f874541572296319a021da463ffaaef612af12bed2aa0"
+  },
   "knowledge/drive-sync-map.md": {
-   "file_id": "86299d96-ee63-485e-a500-b128f0ac4b3e",
-   "sha256": "5ef1ca99ee59308b2f6300e7f6f2c6a1da38fad191ff7acf704696079db3fbbf"
+   "file_id": "907c0690-198f-4690-a5e8-410f44a54f12",
+   "sha256": "31280602040205807276bbc121e20b8379ee19af4c21d4312227c223944fabe5"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",

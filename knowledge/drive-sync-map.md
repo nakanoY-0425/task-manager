@@ -40,6 +40,7 @@
 | technical-materials/master-knowledge-index.md | 1-YQZJ2-90Adf84j1IziA5mFQDZJupIxWmFveBHxgVII |
 | knowledge/muse-handoff-guide.md | 1oqaI8v6pHoEUlSQfVjIYJKf1mCZsSdnEcPIp9LqvNlI |
 | knowledge/ai-navigation-agents.md | 16pg5WYBfdsl4gwJZOqxry6rAmGmpvTogEnMSHlM6xfc |
+| knowledge/discord-navi-setup-guide.md | 1X_1GUBZDIoQD0iSwJKOl5NPNKwwH2tYOxXep1EBIvow |
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
