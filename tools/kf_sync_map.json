@@ -1,8 +1,8 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "6e04c6ee-3fdb-4da1-ad55-1932cb7d014d",
-   "sha256": "9d2cbf7c8ed2c59a9cc25ed09249c0bf37199496af3ed158532f8288ad931a73"
+   "file_id": "6120887f-a6f4-4167-b619-17851f933111",
+   "sha256": "1a0e4bc3b460d3d1cfcfa278debb1c48ffb25e871cf0a72478850c4fd3b729ff"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
@@ -12,9 +12,13 @@
    "file_id": "08b2e9b8-f3a3-44da-bd3d-f338a04e4788",
    "sha256": "772d9d9928dc3a02b98c4809546079eb3898ad62daf0bc38a782e255ee08b3a7"
   },
+  "knowledge/ai-navi-timely-guidance.md": {
+   "file_id": "8531e7a5-b5a9-4c24-82df-80c8b2f05d83",
+   "sha256": "c5350671d1fe6f945e17a10e8f7178e3b1badea3878821580b089ccef6d7f7e5"
+  },
   "knowledge/ai-navigation-agents.md": {
-   "file_id": "52f4af97-440f-4bbf-8f1e-cf88c68ddf4f",
-   "sha256": "f05fc96c17ddf5205f0d04dabd7b741e06a225099d43b1db49045cad68e1017b"
+   "file_id": "65224f35-cdbc-4ee9-ab00-5fdc7d302520",
+   "sha256": "e02570b58ac4eae1faf8dde2d2bb3a3c768fda0ce2c03ca5102adab0d8ff5782"
   },
   "knowledge/behavioral-design-knowledge.md": {
    "file_id": "037bd8fe-83f7-43ce-890a-9d0a6207f658",
@@ -53,8 +57,8 @@
    "sha256": "36779ab60d530094a90384373d54bab8b132224d25152af8a1587cbd83aba6b1"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "d47f933f-60a7-4d01-9913-e3d06a865e26",
-   "sha256": "a9463e0960144e0873d0e659c1f06dcfd9be8b1a271da7dbe0731f983ff67ca2"
+   "file_id": "61039968-d91e-4bc4-9882-cafbcf4fb4fd",
+   "sha256": "9a45de6bbe45feecc3de615180e071b2a0b423b11840d6eb03d545e16a000cef"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
@@ -101,8 +105,8 @@
    "sha256": "e246a38bfb46b0993d20719ea7651cafd70fcf7ecacf2bfecef9852ef335cdda"
   },
   "knowledge/muse-handoff-guide.md": {
-   "file_id": "df24f95f-4d01-4196-a62c-6b62a736dc09",
-   "sha256": "fc3b9903b848c3158ff1b38da5a05262ee4805e83be34f255bfd1760aa7e8136"
+   "file_id": "b4a672b0-810a-4e3a-b96d-900c199bfa14",
+   "sha256": "dabb86d08e342213577d25f0186b8bb0893b706463e04402d810532aaa887af2"
   },
   "knowledge/navi-business-judgment.md": {
    "file_id": "566efa79-619a-471a-a022-1432a9d0dff1",

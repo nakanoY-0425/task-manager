@@ -44,6 +44,7 @@
 | knowledge/navi-business-judgment.md | 1vt8QNRLlGUw7axnYn3tSbPy25wQaP5OMxUfnXr5f-uY |
 | knowledge/navi-judgment-patterns.md | 1t-0L5PGreHKSsPLjLuO9K_ksc3n21fF89YXW6JUAI0I |
 | knowledge/ai-navi-proposal.md | 1xbn0t4mB_5p00VzYK5CDA9eopv0_GLZWa16ZWZDulf0 |
+| knowledge/ai-navi-timely-guidance.md | 12eP_i3FPJNunbn84rUlWwMwh3Z0agPgjBwEI_Pv1jOg |
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
@@ -114,3 +115,7 @@
 - 手順：`/usr/bin/python3 tools/sync_kf_knowledge.py plan` → 出てきたファイルを kf_knowledge の create_upload（名前・要約・使う場面を付ける）→ 返ってきたURLへ curl で PUT → complete_upload → 前の写しがあれば delete_file → `done <path> <file_id> <sha256>` で記録 → `tools/kf_sync_map.json` をコミット。
 - 保険：毎日19:46（日本時間）に予定タスク「ナレッジボックスの定期同期」がこのセッションに届き、同じ手順で差分を上げる。
 - 過去の版：同期前からあった写しは消さずに残す（裕貴さん「今と過去の両方を残したい」）。一部は「99_過去の版（2026年11月14日〜12月1日・比べるとき用に残す）」に移した（03_章別教材〈講師用〉のフォルダごと、Instagramフォルダの4件、01_ナレッジの第10章の1件）。01_ナレッジ・04・05はフォルダ名に「※過去の版を含む」と付けた。00フォルダの写しは更新のたびに入れ替わるが、過去の版はGitHubの履歴に残る。
+
+## 全文スプレッドシートの「MUSE_未取り込み」タブ（2026-12-14追加）
+- Museが「資料一覧」「全文」タブに直接書いた行のうち、まだ取り込んでいないもの（ゆうきの確認待ち）は「MUSE_未取り込み_資料一覧」「MUSE_未取り込み_全文」タブに移してある。作り直しで消すのは「使い方」「資料一覧」「全文」の3タブだけで、MUSE_・MR_・NAV_・DATA_のタブは残す。
+- 受講生の記録の表「AIナビ 案内記録（受講生データ・非公開）」（https://docs.google.com/spreadsheets/d/1B4gKs6f1faCJu48jZy0slDB6ikz3BIXYx94mRkvTEec/edit）は共有フォルダにあるが、リポジトリと全文スプレッドシートには入れない。
