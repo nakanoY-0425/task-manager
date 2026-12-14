@@ -1,8 +1,8 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "6120887f-a6f4-4167-b619-17851f933111",
-   "sha256": "1a0e4bc3b460d3d1cfcfa278debb1c48ffb25e871cf0a72478850c4fd3b729ff"
+   "file_id": "e11e5dc8-d069-4f9b-b8ab-1a9f633e8198",
+   "sha256": "6ba5c20ec5ccebdf1e13f3c6038de153f7525fffc947546d48d0160ed2d95f07"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
@@ -57,8 +57,8 @@
    "sha256": "36779ab60d530094a90384373d54bab8b132224d25152af8a1587cbd83aba6b1"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "61039968-d91e-4bc4-9882-cafbcf4fb4fd",
-   "sha256": "9a45de6bbe45feecc3de615180e071b2a0b423b11840d6eb03d545e16a000cef"
+   "file_id": "fce260c2-6ef4-4248-9e09-7f143ca61651",
+   "sha256": "0b30d98e9c8b05fc55fdbb639a59f8d8eabffa0b437c2625f37c178d31810ff3"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
@@ -73,8 +73,8 @@
    "sha256": "e6ad9c03431b2950cfe27e300e067be7d8ebbced7e1734a8c3b04fedf8b5eabe"
   },
   "knowledge/individual-consulting-product-design.md": {
-   "file_id": "d006aa45-d127-4e99-a08d-4361dc83c38e",
-   "sha256": "361afcaf5bd7e349d2a73dba4d0ed8e8eb1db5f7fbde457376adf3fcbe2ae904"
+   "file_id": "ed7f990b-8b76-4cb0-b297-01c7ab64fbc0",
+   "sha256": "306eb9e196d0f7ed514ceee0a2073b62c9c80e43a6062fa4d34b5d009b299c95"
   },
   "knowledge/instagram-reel-advisor-feedback.md": {
    "file_id": "c7ecbbc6-f5c2-4262-a253-68e4b587afab",
@@ -83,6 +83,10 @@
   "knowledge/intangible-product-design-knowledge.md": {
    "file_id": "477c9eb3-6f08-45f2-92fb-88204ca665d6",
    "sha256": "79d0012ec6f6b43ed3fd101362eb38e40478d7bf8abd7afe1e1ec857a1a3ab62"
+  },
+  "knowledge/knowledge-force-overview.md": {
+   "file_id": "b454adfa-8a23-4a64-83d3-4eaa4bc7c921",
+   "sha256": "bb0d3d2d0d5afd31b085622141e5372000afb8ca0c889c6604e2696f3ffd36d1"
   },
   "knowledge/lp-consulting-knowledge.md": {
    "file_id": "b6455d7b-6d4f-4a5f-b23f-2a4d705e7d4c",
@@ -105,8 +109,8 @@
    "sha256": "e246a38bfb46b0993d20719ea7651cafd70fcf7ecacf2bfecef9852ef335cdda"
   },
   "knowledge/muse-handoff-guide.md": {
-   "file_id": "b4a672b0-810a-4e3a-b96d-900c199bfa14",
-   "sha256": "dabb86d08e342213577d25f0186b8bb0893b706463e04402d810532aaa887af2"
+   "file_id": "3b146ff2-b361-4f7c-bb2d-d49f10e4005e",
+   "sha256": "895d04b6ff1442f78e8e02630994c788646f478bffb777d49f6111ca7d152d7a"
   },
   "knowledge/navi-business-judgment.md": {
    "file_id": "566efa79-619a-471a-a022-1432a9d0dff1",
@@ -140,6 +144,10 @@
    "file_id": "369f87f9-1c4c-4076-9a16-255a79c46954",
    "sha256": "5c7bd24ffbfa56f979ab539f1afd030abeae4685a81b6e43bf5001a79b22e69c"
   },
+  "knowledge/product-design-3plans.md": {
+   "file_id": "3ae0e73a-e484-4eaa-99ab-d267a9fec727",
+   "sha256": "dfeaf153a66c327ee7594966038919320003971a7e15aa81cbd9b63c22744a1d"
+  },
   "knowledge/program-goal-and-value.md": {
    "file_id": "10b4bfbe-6f3f-4cce-a305-458f0b67db32",
    "sha256": "676749547358f15169bebad8aff2401a147ba990449512297283efb608180dc9"
@@ -161,8 +169,8 @@
    "sha256": "14e0489ab9552f2c8c70e1909bda5eaf9ca0050272e5685f96b29c8a51bcb0e8"
   },
   "knowledge/sales-deck-latest.md": {
-   "file_id": "7c13d775-c0f2-41df-a660-6b2bd58f1aa2",
-   "sha256": "166c0b45daad1712e8b5b514c35ca58f117b331917eca089408a2b14bf1c9dd1"
+   "file_id": "6b173791-e94d-4aa4-8ac3-d8375cea9249",
+   "sha256": "f08b00d3efb4bd48e0d4f568caaabd555f667496caae65ec6588a521ffc43d95"
   },
   "knowledge/sales-meeting-knowledge.md": {
    "file_id": "b696f29e-fcc9-470a-8fbb-d663c0a4208c",
@@ -171,6 +179,10 @@
   "knowledge/slack-community-qa-knowledge.md": {
    "file_id": "4b17ba3b-db34-4b5a-8108-c8e01255e3b9",
    "sha256": "fab2a228310d92623e72925a4e31d51b33c730efeef29eb3dad654f81061d071"
+  },
+  "knowledge/standard-prompts-15.md": {
+   "file_id": "cbeb94c8-7b98-4464-a285-46232822c22d",
+   "sha256": "dc5591b0dbf06ff1651890fd6e6627db06e036d78b8c7a0c9644a44d575d55e3"
   },
   "knowledge/story-launch-script-7days.md": {
    "file_id": "b7a44f6c-30b7-4fc7-bb75-84d33a3abf5b",
@@ -301,5 +313,11 @@
    "sha256": "0d4cfc9f3cb02f5981bc6a7cadfd35280b0ab8ec5ff80881a23e7abad9047809"
   }
  },
- "folder_id": "8bc1cf99-f186-4e4f-bfb2-59668aa401d0"
+ "folder_id": "8bc1cf99-f186-4e4f-bfb2-59668aa401d0",
+ "muse_rows": {
+  "file_id": "60753b8c-9516-4785-98c3-6edf4f57e5fc",
+  "sha256": "4c7cf289558177229c9ed1c21c4511544c661d7847bf89ab7a56adb67433c52f",
+  "max_no": 116,
+  "note": "ナレッジ全文スプレッドシートのMuseの追加分の写し（deliverables/sheet_muse_rows.md、gitに入れない）。中身が変わったら上げ直して前の写しを消す"
+ }
 }

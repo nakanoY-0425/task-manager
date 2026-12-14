@@ -45,6 +45,9 @@
 | knowledge/navi-judgment-patterns.md | 1t-0L5PGreHKSsPLjLuO9K_ksc3n21fF89YXW6JUAI0I |
 | knowledge/ai-navi-proposal.md | 1xbn0t4mB_5p00VzYK5CDA9eopv0_GLZWa16ZWZDulf0 |
 | knowledge/ai-navi-timely-guidance.md | 12eP_i3FPJNunbn84rUlWwMwh3Z0agPgjBwEI_Pv1jOg |
+| knowledge/product-design-3plans.md | 1m47kgyVJp1xuZvegn0L64WV_aR50oVczYzyZWJzZMpA |
+| knowledge/standard-prompts-15.md | 1Enxz8CNeddTXacvX6aY5HuGF1VEYwEQTBf-fVV9E-yg |
+| knowledge/knowledge-force-overview.md | 1ZuAGH63dDjtAcy3502eIulTwjWclZDd-EhTnLwfiqq4 |
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
@@ -116,6 +119,17 @@
 - 保険：毎日19:46（日本時間）に予定タスク「ナレッジボックスの定期同期」がこのセッションに届き、同じ手順で差分を上げる。
 - 過去の版：同期前からあった写しは消さずに残す（裕貴さん「今と過去の両方を残したい」）。一部は「99_過去の版（2026年11月14日〜12月1日・比べるとき用に残す）」に移した（03_章別教材〈講師用〉のフォルダごと、Instagramフォルダの4件、01_ナレッジの第10章の1件）。01_ナレッジ・04・05はフォルダ名に「※過去の版を含む」と付けた。00フォルダの写しは更新のたびに入れ替わるが、過去の版はGitHubの履歴に残る。
 
-## 全文スプレッドシートの「MUSE_未取り込み」タブ（2026-12-14追加）
+## 全文スプレッドシートを正本にする（2026-12-14、ゆうきさんの決定）
+- ゆうきさんの決定（2026-12-14、「無理がないならAで」「うまいことやって」）：**ナレッジ全文スプレッドシートを正本にする。** 役割は、Museがナレッジ・情報を出す係（シートに直接書き足す）、Claude CodeはそれをもとにAIエージェントを作ったり大きな作業をしたりする係。
+- それまで（2026-12-11〜12-14）は、リポジトリが正本でシートは毎回作り直す写しだった。そのままだとMuseの書き足しが作り直しで消えるため、次の仕組みに変えた。
+  - **No.を固定**：Claudeの資料（リポジトリの .md と技術教材の原本の本文）のNo.は`tools/knowledge_sheet_numbers.json`で固定（1〜88は2026-12-14時点の並び）。Claudeが新しい資料を足すと、そのときのいちばん大きいNo.＋1になる。
+  - **Museの行は消さない**：作り直すとき、Claudeの資料に無いNo.の行を「Museの追加分」として、今のシートからそのまま引き継ぐ。資料一覧に「入れた人」（Claude／Muse）の列を足した。
+  - **言い方の直し**：体についての言い方の決まり（受講生の行為に「指圧」と書かない等）に合わない所は、`tools/muse_row_fixes.json`に「No.・元の文・直した文」を足すと、作り直すときにMuseの行にも当たる。
+  - **作り直しの手順**：①Googleドライブの download_file_content で今のシートを xlsx で書き出す（exportMimeType = application/vnd.openxmlformats-officedocument.spreadsheetml.sheet）、②`/usr/bin/python3 tools/build_knowledge_all_sheet.py <日付> <書き出したxlsx> <スクラッチパッド>/knowledge_all.xlsx`、③〜⑥は上の「ナレッジ全文スプレッドシート」の項と同じ（一時ファイルにアップロード→3タブをコピー→古い3タブを消して名前を戻す→一時ファイルをゴミ箱へ）。②と③の間にMuseが書き足すと消えるので、③の直前に資料一覧のいちばん大きいNo.をもう一度確かめ、増えていたら①からやり直す。
+  - **作業の始めに差分を読む**：資料一覧のいちばん大きいNo.を確かめ、`tools/sheet_read_state.json`の「前に読んだNo.」より大きい分だけ全文タブで読む。読んだら記録を更新する。中身が既存の決定事項と食い違うときは、ゆうきさんに確認する（No.が大きい方を新しい訂正として扱うのが基本）。
+  - **ナレッジボックス**：作り直すとき、Museの追加分を`deliverables/sheet_muse_rows.md`（gitに入れない）にも書き出す。これを「00_最新ナレッジ」に「ナレッジ全文スプレッドシート｜Museの追加分（写し）」として上げ直す（記録は`tools/kf_sync_map.json`の`muse_rows`）。
+- 2026-12-14に、MUSE_未取り込みタブにあった4件のうち3件（商品設計・プロンプト集・ナレッジフォースの概要）をリポジトリに取り込み、No.117〜119になった。残りの1件（標準装備と特典5つ）は商品設計の資料にまとめた。MUSE_未取り込みタブは消した。
+
+## 全文スプレッドシートの「MUSE_未取り込み」タブ（2026-12-14追加・同日に役目を終えて削除）
 - Museが「資料一覧」「全文」タブに直接書いた行のうち、まだ取り込んでいないもの（ゆうきの確認待ち）は「MUSE_未取り込み_資料一覧」「MUSE_未取り込み_全文」タブに移してある。作り直しで消すのは「使い方」「資料一覧」「全文」の3タブだけで、MUSE_・MR_・NAV_・DATA_のタブは残す。
 - 受講生の記録の表「AIナビ 案内記録（受講生データ・非公開）」（https://docs.google.com/spreadsheets/d/1B4gKs6f1faCJu48jZy0slDB6ikz3BIXYx94mRkvTEec/edit）は共有フォルダにあるが、リポジトリと全文スプレッドシートには入れない。
