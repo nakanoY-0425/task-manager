@@ -50,6 +50,7 @@
 | knowledge/knowledge-force-overview.md | 1ZuAGH63dDjtAcy3502eIulTwjWclZDd-EhTnLwfiqq4 |
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
+| knowledge/pt-new-account-plan.md | 10gax9NomuSIx4dRbKo9vRbR5jdNtTKj3Klv9zLEVw-U |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
 | knowledge/intangible-product-design-knowledge.md | 1dPQIUcOZW0BQ8GP9JFNTH9T5AILB2byBB7NDKIhXNtE |
 | knowledge/lp-consulting-knowledge.md | 1hj-foI1rMcz1d34CsuHTePBnuSYlvfTgFO5ImWEIk2U |
