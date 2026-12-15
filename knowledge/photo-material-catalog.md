@@ -253,3 +253,5 @@
 - 使ったところ：新しいアカウントのストーリーズ12/15の2枚（No.79・72）、ハイライト「はじめまして」2枚目（No.69）、「無料体験」1枚目（No.82）。家の中で指導している様子は「ご自宅などに伺います」と一番合う。
 - 横長の写真（タオルの写真）は、縦長のストーリーズにすると2人が切れるので、リールの場面やフィード投稿に向く。
 - （確認待ち）この家が出張先のお客様の家か、裕貴さんの家か。お客様の家なら、家の中が写ることもお客様に確かめておく。
+
+- **追加（2026-12-15、同じ日に説明なしで16枚）**：タオルを引き合う写真4枚を追加（No.85〜88：[IMG_4443](https://drive.google.com/file/d/1qeJ05kY5MVa6yx6JzvgOIfgEuJ0KRPsQ/view)・[IMG_4444](https://drive.google.com/file/d/1MbwfhG6eabDmKKIMnuRqNVsZT2y2iQOf/view)・[IMG_4446](https://drive.google.com/file/d/1pichbxuRbGdgT8gg-gDdv2EVRKyXyt4S/view)・[IMG_4447](https://drive.google.com/file/d/1lmpZcgxfbrHVtYYgaAxnVvkUJyHshQXZ/view)）。残り12枚は1F章（2026-11-23）の腕組みの顔写真などと同じもので、そのうち前は送信の上限で入れられなかった[IMG_0598](https://drive.google.com/file/d/1dHKibxYywRrLLVJ0qbufr91Dh2zPUjUW/view)（胸から上・笑顔）を写真ライブラリに入れ、新しいアカウントのアイコンにした（IMG_0157から差し替え）。
