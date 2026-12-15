@@ -25,7 +25,7 @@ for line in open(REPO+'/knowledge/drive-sync-map.md',encoding='utf-8'):
 m['knowledge/drive-sync-map.md']='16hJxmg3ow0sXo_MiWXxS2Gi17wCjr4uIophOXMXmmXs'
 toc=json.load(open(REPO+'/tools/knowledge_all_sheet_names.json',encoding='utf-8'))  # docid -> [cat,name]
 ls=lambda p='': subprocess.check_output(['git','-C',REPO,'-c','core.quotepath=off','ls-files']+([p] if p else []),text=True).split('\n')
-files=[f for f in ls() if (f.endswith('.md') or f.endswith('.csv')) and f!='README.md' and not f.startswith('.claude/')]  # .claude/skills（有料講座）は入れない
+files=[f for f in ls() if (f.endswith('.md') or f.endswith('.csv')) and f!='README.md' and not f.startswith('.claude/') and not f.startswith('中野美香/')]  # .claude/skills（有料講座）は入れない
 TXT_DIR='technical-materials/source/extracted_text/'
 txts=sorted([f for f in ls(TXT_DIR) if f.endswith('.txt')], key=lambda f:[int(x) for x in re.match(r'.*?/(\d+)-(\d+)-(\d+)',f).groups()])
 order={d:i for i,d in enumerate(toc.keys())}
