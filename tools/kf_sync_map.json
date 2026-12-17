@@ -1,8 +1,8 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "293c14e6-c19f-4605-8138-c07214c64d9d",
-   "sha256": "51783e3fd7504b8fca5eba621fb34fd64d0e98b742804e91c3f02209eb9062ae"
+   "file_id": "954fd170-2ca9-4378-a935-2d656e4c09df",
+   "sha256": "b79ff3aa22733efcd322a24b3a4d2b46f4fad48c4f34da211da75f57cb617401"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
@@ -57,8 +57,8 @@
    "sha256": "36779ab60d530094a90384373d54bab8b132224d25152af8a1587cbd83aba6b1"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "9cbdb265-cbf7-4d80-a202-fd47ab5e8e60",
-   "sha256": "ecec1d2b87632f90c9a4ac7026fb23a99ab45c5616735fe0158c3c7b41f5c2fb"
+   "file_id": "14c46c92-bb9c-45f7-9d58-87deb5084091",
+   "sha256": "4a7f4a6710b04608274106afd148cfd9d244d49324a22e0b78978d46cd3bc2d5"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
@@ -77,8 +77,8 @@
    "sha256": "306eb9e196d0f7ed514ceee0a2073b62c9c80e43a6062fa4d34b5d009b299c95"
   },
   "knowledge/instagram-reel-advisor-feedback.md": {
-   "file_id": "c7ecbbc6-f5c2-4262-a253-68e4b587afab",
-   "sha256": "cb8cc65759d314f828d87e6d540dd809dde0b71d5c2c53b9e116b6e758c4fb9f"
+   "file_id": "d1dd10cb-26ab-4ea4-a459-5fdbd5440d67",
+   "sha256": "8800bea7751e315dfd53fd2fd43ca0e2d91522d93b8992e41ccce49df9010cc5"
   },
   "knowledge/intangible-product-design-knowledge.md": {
    "file_id": "477c9eb3-6f08-45f2-92fb-88204ca665d6",
@@ -133,8 +133,8 @@
    "sha256": "316326a50174105e484b21148d5f937c4651021eb30c1de03f6e31f105d50e99"
   },
   "knowledge/photo-material-catalog.md": {
-   "file_id": "e371671a-c397-44a9-935f-0f3748193d94",
-   "sha256": "bc7a9c8a1a645b47712f5760740b64185be7bc59ac6b05a8dae8525d1d36c314"
+   "file_id": "ba16adf4-f973-4f4b-a144-f3d9b4cd4dcd",
+   "sha256": "2f089d292dc21ac012e788bb0f4c8d9ebccd585c4f0c84e21ebcd918a81669eb"
   },
   "knowledge/predicted-faq.md": {
    "file_id": "c3c6eecf-08cd-4314-8439-d839a0ec30d7",
@@ -169,8 +169,12 @@
    "sha256": "14e0489ab9552f2c8c70e1909bda5eaf9ca0050272e5685f96b29c8a51bcb0e8"
   },
   "knowledge/pt-new-account-plan.md": {
-   "file_id": "f76e6516-e726-43dc-bff4-fc7ebd47a3bf",
-   "sha256": "4955abe97afb93fdcb2bae71c0cc005d7dced169fa9d466b4eff801ba39310d5"
+   "file_id": "aec9fd95-7ac3-4de4-b439-112706748d38",
+   "sha256": "f25f810f536844db6147fff7cc4018f4aa6e110ac3f3a1e55e4c922062532930"
+  },
+  "knowledge/reels-week1-scripts.md": {
+   "file_id": "c9581647-b908-4f88-b9cb-34bae2167a2f",
+   "sha256": "9e214afc7d95f7f9e3ab775ba21550a553eeab16212f90493131f082612e9808"
   },
   "knowledge/sales-deck-latest.md": {
    "file_id": "6b173791-e94d-4aa4-8ac3-d8375cea9249",

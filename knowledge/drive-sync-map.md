@@ -51,6 +51,7 @@
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
 | knowledge/pt-new-account-plan.md | 1M5OVNnEYqR7UWj57foZ0JDYTWc4fU0ZAvOlIbynR3Xc |
+| knowledge/reels-week1-scripts.md | 1UDq6FN1s8RHFBGEhx6OHeKQCuxrXT77tJukp19oePSc |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
 | knowledge/intangible-product-design-knowledge.md | 1dPQIUcOZW0BQ8GP9JFNTH9T5AILB2byBB7NDKIhXNtE |
 | knowledge/lp-consulting-knowledge.md | 1hj-foI1rMcz1d34CsuHTePBnuSYlvfTgFO5ImWEIk2U |
