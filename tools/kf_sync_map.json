@@ -1,8 +1,8 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "b94af75f-7901-42e0-b16b-1506cf368a36",
-   "sha256": "7d2c7010f96d8111f3da6fd69644d2ce025715484dc431828e992fb496db632c"
+   "file_id": "37d7ab99-4ed2-4118-aa12-378390183a06",
+   "sha256": "17403e3b1c478df6b6c58453b93cf0189f23a9ae5eba86e9e8ed50331f00d397"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
@@ -57,8 +57,8 @@
    "sha256": "36779ab60d530094a90384373d54bab8b132224d25152af8a1587cbd83aba6b1"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "1fa6dadb-2b97-44e0-9d11-4c7bfd63c706",
-   "sha256": "2e663e6340b3f235f85af0592a436ec0c78931b01c0427808632265faf16d6cf"
+   "file_id": "12f8a02d-e7af-438e-9195-0d91ba4a09ee",
+   "sha256": "1ce89871873c16cdfd3742976497a2d221837e0b5dfe386197ac8e59400038c8"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
@@ -133,12 +133,12 @@
    "sha256": "316326a50174105e484b21148d5f937c4651021eb30c1de03f6e31f105d50e99"
   },
   "knowledge/photo-material-catalog.md": {
-   "file_id": "dd5b3f26-1e0c-4113-ae68-2141abc71a8c",
-   "sha256": "659ce5d6357efc8e94f2310818b0d58e51596a695ad4b6221a51c829d865ea62"
+   "file_id": "3f4f709f-8113-4868-be7c-2fe41f2a1c4c",
+   "sha256": "4de39c4c9c637bed7d370ac8ccfc978959dd742f278ffdf9d33f98a4ead7ffbb"
   },
   "knowledge/post-edit-model-samples.md": {
-   "file_id": "3aec1ad9-6c11-4e4f-b8af-6b38f4ad58ef",
-   "sha256": "915e32000d8889ddb44e3c7b51aa719ab49e26bbe602e9a1a69e2cf6143a3a6a"
+   "file_id": "5085cfd2-0676-41a8-b057-be0cf95e536a",
+   "sha256": "3e6321ad1cb3e78d218439450034387d5b6f6ee58adceae37e2afe83bef60d89"
   },
   "knowledge/predicted-faq.md": {
    "file_id": "c3c6eecf-08cd-4314-8439-d839a0ec30d7",
@@ -311,6 +311,10 @@
   "technical-materials/master-knowledge-index.md": {
    "file_id": "2b1be5e6-ee82-4aeb-b599-0c84204aaf03",
    "sha256": "75fd73d27b6bede0134bfcb4e3bf1e491903297a05f77bc5b5fdc55400555b37"
+  },
+  "technical-materials/muscle-judgment-from-textbook.md": {
+   "file_id": "b1ce29ae-48f7-4796-937b-22594b6dd30a",
+   "sha256": "6ba74b166066550e8ab56d921f306a2d03a75c191a6289446faa90741f0643fd"
   },
   "technical-materials/navi-body-judgment.md": {
    "file_id": "18b3c063-7afe-43af-9b46-09418c20ada1",

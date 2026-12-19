@@ -89,6 +89,7 @@
 | technical-materials/lectures/A1-neos-plus-personal-training-draft.md | 1UgOtwRzMDTeC_0OSub_O5GCjZrVaXfOVonKZvfeSWa0 |
 | technical-materials/manual-resistance-system.md | 1aCMzRiOtmcS4S972KgVoorZ0PHeKF_VSYJ_IBq4feLM |
 | technical-materials/navi-body-judgment.md | 1NxBf3Hef9Dglxvtro88EDlas7_cJaI5vKH_Ch_H1oyc |
+| technical-materials/muscle-judgment-from-textbook.md | 1J0Cn-34oE92vNXvPDwKlNBHTmzFSVsL3qFiV-IueJjQ |
 
 ### 既存ドキュメント（2026-11-15に共有フォルダへ移動済み。以前は別の場所にあった）
 | リポジトリ | GoogleドキュメントID |
