@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');const fs=require('fs');
+const css=fs.readFileSync('node_modules/@fontsource/dela-gothic-one/index.css','utf8').replace(/url\(\.\/files\/([^)]+)\)/g,(m,f)=>`url(file://${process.cwd()}/node_modules/@fontsource/dela-gothic-one/files/${f})`);
+const S={
+sweat:[200,280,`<path d="M100 14 C128 80 178 128 178 184 A78 78 0 0 1 22 184 C22 128 72 80 100 14Z" fill="#58C3FF" stroke="#111" stroke-width="16" stroke-linejoin="round"/><ellipse cx="66" cy="190" rx="15" ry="26" fill="#fff" transform="rotate(18 66 190)"/>`],
+bulb:[300,360,`<rect x="112" y="248" width="76" height="66" rx="12" fill="#B4BAC0" stroke="#111" stroke-width="14"/><path d="M118 272H182M118 294H182" stroke="#111" stroke-width="6"/><circle cx="150" cy="160" r="104" fill="#FFE14D" stroke="#111" stroke-width="16"/><circle cx="112" cy="122" r="24" fill="#fff"/><path d="M122 190 L136 160 L150 186 L164 160 L178 190" fill="none" stroke="#C98A00" stroke-width="9" stroke-linejoin="round"/>`],
+rays:[520,520,[...Array(7)].map((_,i)=>`<g transform="rotate(${-90+i*30} 260 260)"><rect x="248" y="22" width="24" height="70" rx="12" fill="#FFD400" stroke="#111" stroke-width="10"/></g>`).join('')],
+star:[240,240,`<path d="M120 12 C130 88 152 110 228 120 C152 130 130 152 120 228 C110 152 88 130 12 120 C88 110 110 88 120 12Z" fill="#FFE14D" stroke="#111" stroke-width="14" stroke-linejoin="round"/>`],
+q:[300,340,`<text x="150" y="290" text-anchor="middle" font-family="Dela Gothic One" font-size="300" fill="#FFD400" stroke="#111" stroke-width="34" paint-order="stroke" stroke-linejoin="round">?</text>`],
+pika:[420,170,`<text x="210" y="122" text-anchor="middle" font-family="Dela Gothic One" font-size="104" fill="#FFD400" stroke="#111" stroke-width="24" paint-order="stroke" stroke-linejoin="round" transform="rotate(-8 210 85)">ピカッ</text>`],
+kira:[420,170,`<text x="210" y="122" text-anchor="middle" font-family="Dela Gothic One" font-size="104" fill="#FFD400" stroke="#111" stroke-width="24" paint-order="stroke" stroke-linejoin="round" transform="rotate(-8 210 85)">キラッ</text>`]};
+(async()=>{const b=await chromium.launch();const p=await b.newPage();fs.writeFileSync('p.html','x');
+for(const k in S){const [w,h,s]=S[k];await p.setViewportSize({width:w,height:h});fs.writeFileSync('p.html',`<style>${css} body{margin:0;background:transparent}</style><svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">${s}</svg>`);await p.goto('file://'+process.cwd()+'/p.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);await p.screenshot({path:k+'.png',omitBackground:true});}
+await b.close()})();
