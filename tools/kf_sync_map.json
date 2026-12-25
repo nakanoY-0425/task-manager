@@ -1,8 +1,8 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "1e84bc33-0da6-4e52-b6c4-93ca97963cf3",
-   "sha256": "51b5458c30c326b8e0c2980c8d318f36b9790a61aa7dcc28c54c1938aa6a5057"
+   "file_id": "1029d03f-c865-4ed9-9c02-756de0d28aef",
+   "sha256": "ee1a8093e484c994d59a319ef0d3e5f89e0da87102c4d05d31f4859aeaf3e568"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
@@ -57,8 +57,8 @@
    "sha256": "36779ab60d530094a90384373d54bab8b132224d25152af8a1587cbd83aba6b1"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "12f8a02d-e7af-438e-9195-0d91ba4a09ee",
-   "sha256": "1ce89871873c16cdfd3742976497a2d221837e0b5dfe386197ac8e59400038c8"
+   "file_id": "678cec29-d19e-4f6d-a8ab-d7ac632b73a3",
+   "sha256": "1c637ac88e75028bb50a1bff940674ee589f621d2322a27cff7420de8888cc62"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
@@ -69,16 +69,16 @@
    "sha256": "1a4e5118f79ce5fa3abbf0b0b93569a5aaf24e171e7c4b91a8ef830dfd872528"
   },
   "knowledge/ground-game-x-instagram-integrated-knowledge.md": {
-   "file_id": "0c504c94-0de9-440a-b62b-8e7c22b2f548",
-   "sha256": "e6ad9c03431b2950cfe27e300e067be7d8ebbced7e1734a8c3b04fedf8b5eabe"
+   "file_id": "68804b70-ad46-4ed4-a39b-8ddaa0b1675a",
+   "sha256": "430991f514dd4e8f544732692ae6a3afb0a78a87e9753b097d05fa9f301c901a"
   },
   "knowledge/individual-consulting-product-design.md": {
    "file_id": "ed7f990b-8b76-4cb0-b297-01c7ab64fbc0",
    "sha256": "306eb9e196d0f7ed514ceee0a2073b62c9c80e43a6062fa4d34b5d009b299c95"
   },
   "knowledge/instagram-reel-advisor-feedback.md": {
-   "file_id": "b7991691-4a7f-4368-8c1b-945431f88066",
-   "sha256": "083202a31c644db6f72a5941ae6772c77d0df8777ab2834dfd6259f36c1f54d8"
+   "file_id": "83c62f73-6095-445f-8467-b1c1750828b5",
+   "sha256": "a1346d3e3226d6d3c8a4776ba06598cfe6afc12418c5892cb415f8d07075f0e3"
   },
   "knowledge/intangible-product-design-knowledge.md": {
    "file_id": "477c9eb3-6f08-45f2-92fb-88204ca665d6",
@@ -109,8 +109,8 @@
    "sha256": "e246a38bfb46b0993d20719ea7651cafd70fcf7ecacf2bfecef9852ef335cdda"
   },
   "knowledge/muse-handoff-guide.md": {
-   "file_id": "e52606a7-e427-4853-8b5b-2d4af01109a9",
-   "sha256": "28d8340ec094ca84eb242babdf43cfe95f7ca4936320b3f1855bbbc49719dcff"
+   "file_id": "cb1516c8-3ae7-4cde-85ed-9d465e560c74",
+   "sha256": "428d949b1a86dd084aa8d4f6fd7edc40fa1833a5e7980d7c58b96397eafe72ff"
   },
   "knowledge/navi-business-judgment.md": {
    "file_id": "566efa79-619a-471a-a022-1432a9d0dff1",
@@ -121,8 +121,8 @@
    "sha256": "2d9b7bf5a0cfd620c003afb8312f29ab62ea4c06b54174c792c00cd1ca4c967a"
   },
   "knowledge/osaru-insights.md": {
-   "file_id": "b3117356-e7cc-439d-a47e-7ec5e8de572e",
-   "sha256": "a5a705ce411ec377fc818b680464b4418a2e53f32a7c2d3b226bd832254c9204"
+   "file_id": "3b1c7232-d032-4ad3-ab8d-08525729b27e",
+   "sha256": "da62e9c96602590fe37e3a02d4087e0d945cc1f0fcb401252fc13aa65286419c"
   },
   "knowledge/other-business-engagements.md": {
    "file_id": "e1dbe998-151c-4c30-bdea-221afc4b6753",
@@ -137,8 +137,8 @@
    "sha256": "4de39c4c9c637bed7d370ac8ccfc978959dd742f278ffdf9d33f98a4ead7ffbb"
   },
   "knowledge/post-edit-model-samples.md": {
-   "file_id": "d20a6b7a-720a-41c0-a785-ef427263a263",
-   "sha256": "c4c027b48ba810214ffe565435023b8aedcfd0a80653aeb5435fff43b176590c"
+   "file_id": "2e0cc901-9cdc-4768-85f0-4725b733660f",
+   "sha256": "eb5c8a8eaba3537c17799b5a7b81d0609027e6e67c4018d30dceb3ef4865364d"
   },
   "knowledge/predicted-faq.md": {
    "file_id": "c3c6eecf-08cd-4314-8439-d839a0ec30d7",
@@ -160,6 +160,10 @@
    "file_id": "882d2251-68da-41ba-9b27-fb4e49969ae6",
    "sha256": "4955b1fe57f1236cb813a61cacce7acfb8a17074208ea29e2bea6cdb930c0f8d"
   },
+  "knowledge/pt-captions-1225-0101.md": {
+   "file_id": "6e250ba3-7fe9-492a-82ee-4123c8962541",
+   "sha256": "3e176f6e39e9e89f7960831136b2f1caabed39dfd008f63e685215b3286f7bfd"
+  },
   "knowledge/pt-coaching-marketing-knowledge.md": {
    "file_id": "c3918ab6-5a75-4b6e-99d3-690794a03ccb",
    "sha256": "795b0beb34acda32d70149e0d977bf6fed822a91435f04bafa22dd598d11f081"
@@ -173,8 +177,16 @@
    "sha256": "09f87f42baa908ed1e5f0bce677f841ca7de1d987bd1690ce9ad16cdd2d28d00"
   },
   "knowledge/pt-new-account-plan.md": {
-   "file_id": "ceef9161-6f4c-4204-bcc3-025f2cd16387",
-   "sha256": "f65f435535e70122acc967601e768317fa114b3fa719313ec92fbca2f11fadbd"
+   "file_id": "ff345f71-e2b3-4584-aef4-be4eb5a780ec",
+   "sha256": "803334d774ea9e7f23dea0524f55a4509a3f5d996183a0dbc9e63d17c302147e"
+  },
+  "knowledge/pt-talking-reels-1225-0104.md": {
+   "file_id": "a54d2d6f-d26f-4f63-80de-136da7a2cd5b",
+   "sha256": "29ae734a86e53fb24153a7c55d90f00ca2baccfc171fbdee0c06f2c3938d9164"
+  },
+  "knowledge/reels-20-scripts-1225.md": {
+   "file_id": "5caeb0e8-6412-482c-ab65-2a31b583e128",
+   "sha256": "c5ede896a14353b79a6f12af437eb76346f8f32b38d81ea1504dd440381f4213"
   },
   "knowledge/reels-week1-scripts.md": {
    "file_id": "c9581647-b908-4f88-b9cb-34bae2167a2f",

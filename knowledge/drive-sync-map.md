@@ -51,6 +51,9 @@
 | knowledge/corporate-wellness-and-sns-plan.md | 1YGaZE4BrYBsr9fGeOqUsuKSDHLH5cd7liDbkVgqRghg |
 | knowledge/pt-instagram-story-ideas.md | 1GZwzHWPL7dC3R8zxXIiXqpjrPqDWqKQHXYg9ihkqLWg |
 | knowledge/pt-new-account-plan.md | 1M5OVNnEYqR7UWj57foZ0JDYTWc4fU0ZAvOlIbynR3Xc |
+| knowledge/pt-talking-reels-1225-0104.md | 1pUmYYuPrZJ-DHSfP365Og8r3st87Y6e8kiIuY2zFIVw |
+| knowledge/pt-captions-1225-0101.md | 12mf1zYkOfmbWFaw7xII2xIRkHa3PI2w1mY54uy4Olc0 |
+| knowledge/reels-20-scripts-1225.md | 1owiOqMalqRdVoBlu7mriHGlpx0HkkD-umgjv-3irvqE |
 | knowledge/reels-week1-scripts.md | 1UDq6FN1s8RHFBGEhx6OHeKQCuxrXT77tJukp19oePSc |
 | knowledge/post-edit-model-samples.md | 15Klf5015y0sAehvLy3i0yRmx9nzcnPUCLyLKieBUbkM |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
