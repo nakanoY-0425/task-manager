@@ -30,7 +30,7 @@ def load_map():
 def target_files():
     out = subprocess.check_output(['git', '-C', REPO, '-c', 'core.quotepath=off', 'ls-files'], text=True).split('\n')
     return [f for f in out if f.endswith('.md') and f != 'README.md'
-            and not f.startswith('.claude/') and not f.startswith('中野美香/') and '/source/' not in f]
+            and not f.startswith('.claude/') and not f.startswith('tools/') and not f.startswith('中野美香/') and '/source/' not in f]
 
 
 def names():

@@ -77,8 +77,8 @@
    "sha256": "306eb9e196d0f7ed514ceee0a2073b62c9c80e43a6062fa4d34b5d009b299c95"
   },
   "knowledge/instagram-reel-advisor-feedback.md": {
-   "file_id": "83c62f73-6095-445f-8467-b1c1750828b5",
-   "sha256": "a1346d3e3226d6d3c8a4776ba06598cfe6afc12418c5892cb415f8d07075f0e3"
+   "file_id": "f2e91cfe-1c87-48b9-a909-742561915e79",
+   "sha256": "82bab6aa36dc3f9eee5a6b9ab07913521f21d0fcca1ee07a378c175bbb84a7dc"
   },
   "knowledge/intangible-product-design-knowledge.md": {
    "file_id": "477c9eb3-6f08-45f2-92fb-88204ca665d6",
@@ -121,8 +121,8 @@
    "sha256": "2d9b7bf5a0cfd620c003afb8312f29ab62ea4c06b54174c792c00cd1ca4c967a"
   },
   "knowledge/osaru-insights.md": {
-   "file_id": "3b1c7232-d032-4ad3-ab8d-08525729b27e",
-   "sha256": "da62e9c96602590fe37e3a02d4087e0d945cc1f0fcb401252fc13aa65286419c"
+   "file_id": "2c664b17-67bf-4875-bc34-c5001e4e9278",
+   "sha256": "611192cc24be76c97697124f9ceb238a5b7959fce6428f54f6a6ba6857b791c6"
   },
   "knowledge/other-business-engagements.md": {
    "file_id": "e1dbe998-151c-4c30-bdea-221afc4b6753",
@@ -181,8 +181,8 @@
    "sha256": "803334d774ea9e7f23dea0524f55a4509a3f5d996183a0dbc9e63d17c302147e"
   },
   "knowledge/pt-talking-reels-1225-0104.md": {
-   "file_id": "a54d2d6f-d26f-4f63-80de-136da7a2cd5b",
-   "sha256": "29ae734a86e53fb24153a7c55d90f00ca2baccfc171fbdee0c06f2c3938d9164"
+   "file_id": "e602d812-fd3f-4071-9dbd-0e602fbbf042",
+   "sha256": "635e520d8b6dcf6854071ead24cea105cd0d80e9f7cbfdb9ae87fc1c5344fb51"
   },
   "knowledge/reels-20-scripts-1225.md": {
    "file_id": "5caeb0e8-6412-482c-ab65-2a31b583e128",
@@ -343,9 +343,9 @@
  },
  "folder_id": "8bc1cf99-f186-4e4f-bfb2-59668aa401d0",
  "muse_rows": {
-  "file_id": "ed74084e-49a0-487e-9c34-5d930d2bdcdc",
-  "max_no": 196,
+  "file_id": "9509364c-360b-48e5-9e3f-0f82cda6fba4",
+  "max_no": 211,
   "note": "ナレッジ全文スプレッドシートのMuseの追加分の写し（deliverables/sheet_muse_rows.md、gitに入れない）。中身が変わったら上げ直して前の写しを消す",
-  "sha256": "97c65e13a121dca79c95904d843f700a449cd47f935f9e05b2930f9a8df4c208"
+  "sha256": "b26cb2d39a4d2e0d994219ac52bbd41a9cf86af743d542b4d718d993589d3e0d"
  }
 }
