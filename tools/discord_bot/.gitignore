@@ -1,0 +1,7 @@
+.env
+knowledge/*
+!knowledge/README.md
+data/*
+!data/.gitkeep
+__pycache__/
+*service-account*.json
