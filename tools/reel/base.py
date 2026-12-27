@@ -63,8 +63,8 @@ for j in idx:
     MS=[masks(f) for f in F]; top=[];chin=[];fx=[]
     for m in MS:
         hy=np.where((m[1]>.5).sum(1)>3)[0]; ys,xs=np.where(m[3]>.5); top.append(hy.min()/m[1].shape[0]*H); chin.append(np.percentile(ys,99.5)/m[1].shape[0]*H); fx.append(np.median(xs)/m[1].shape[1]*W)
-    ch=np.median(chin); x=np.median(fx); z=max(cfg['scale']*s.get('zoom',1),(H-cfg['chin'])/(H-ch)+.003)
-    dy=cfg['chin']-ch*z; dx=np.clip(540-x*z,W-W*z,0)
+    cc=s.get('chin',cfg['chin']); ch=np.median(chin); x=np.median(fx); z=max(cfg['scale']*s.get('zoom',1),(H-cc)/(H-ch)+.003)
+    dy=cc-ch*z; dx=np.clip(540-x*z,W-W*z,0)
     print(j,'top %d chin %d..%d x %d'%(np.median(top)*z+dy,min(chin)*z+dy,max(chin)*z+dy,x*z+dx),'bottom %d'%(H*z+dy),flush=True)
     q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-threads','1','-preset','veryfast','-crf','15','-pix_fmt','yuv420p',f"{cfg['out']}_{j:02d}.mp4"],stdin=subprocess.PIPE)
     prev=None
