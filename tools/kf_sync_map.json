@@ -1,8 +1,8 @@
 {
  "files": {
   "CLAUDE.md": {
-   "file_id": "1029d03f-c865-4ed9-9c02-756de0d28aef",
-   "sha256": "ee1a8093e484c994d59a319ef0d3e5f89e0da87102c4d05d31f4859aeaf3e568"
+   "file_id": "5a754d47-2e3f-4a86-bbb8-548590948b2c",
+   "sha256": "e749cef83bd015d5433d02b591777353aafaac26c5d34736bd9cd04fd456f975"
   },
   "knowledge/5year-growth-roadmap-10oku.md": {
    "file_id": "2dacf52d-418f-4371-921b-87bf3c5aee54",
@@ -57,8 +57,8 @@
    "sha256": "36779ab60d530094a90384373d54bab8b132224d25152af8a1587cbd83aba6b1"
   },
   "knowledge/drive-sync-map.md": {
-   "file_id": "678cec29-d19e-4f6d-a8ab-d7ac632b73a3",
-   "sha256": "1c637ac88e75028bb50a1bff940674ee589f621d2322a27cff7420de8888cc62"
+   "file_id": "cf18e6f2-a587-48c9-b65b-71071c3dc4fd",
+   "sha256": "6f8a277bdf76b37e8b90d991863e1dc6a548b2c7e1e06e17bbda9dc2acff2862"
   },
   "knowledge/education-principles.md": {
    "file_id": "8d770643-d7ef-4958-b26d-c08cf9ce94f0",
@@ -77,8 +77,8 @@
    "sha256": "306eb9e196d0f7ed514ceee0a2073b62c9c80e43a6062fa4d34b5d009b299c95"
   },
   "knowledge/instagram-reel-advisor-feedback.md": {
-   "file_id": "3d73e92a-90b7-4f57-8dd4-b5cae6e4ff63",
-   "sha256": "84e4dcd63891b16dd3f8ba2f3ada89b46e59133d409fa54ce80ea2ceaa7a8e17"
+   "file_id": "6f4c1932-f7a8-414d-b0b6-7b54e7f050ed",
+   "sha256": "7b8c528fa7403dafd80f4bf08ef33dc5d35d64fc940fee7a0c5c37dde9ebbd6f"
   },
   "knowledge/intangible-product-design-knowledge.md": {
    "file_id": "477c9eb3-6f08-45f2-92fb-88204ca665d6",
@@ -211,6 +211,10 @@
   "knowledge/story-launch-script-7days.md": {
    "file_id": "b7a44f6c-30b7-4fc7-bb75-84d33a3abf5b",
    "sha256": "4922ad319f78a817bbabdfd87e9aa1ce9d6e4e55dda9c13cd58556083acc313c"
+  },
+  "knowledge/student-post-review-guide.md": {
+   "file_id": "07143a62-bcf8-488e-8c97-282ab38364cc",
+   "sha256": "446eb0a80c1fe0004be3c6f76aad98c4e862910d78e9f631e65cdf75590a0d3f"
   },
   "knowledge/study-materials/chapter00.md": {
    "file_id": "0da501a5-89a2-4bec-bbc2-e3e4e61af781",
