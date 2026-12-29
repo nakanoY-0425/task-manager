@@ -55,6 +55,7 @@
 | knowledge/pt-captions-1225-0101.md | 12mf1zYkOfmbWFaw7xII2xIRkHa3PI2w1mY54uy4Olc0 |
 | knowledge/reels-20-scripts-1225.md | 1owiOqMalqRdVoBlu7mriHGlpx0HkkD-umgjv-3irvqE |
 | knowledge/reels-week1-scripts.md | 1UDq6FN1s8RHFBGEhx6OHeKQCuxrXT77tJukp19oePSc |
+| knowledge/student-post-review-guide.md | 1n8nhjHTrXL1o7NVPy08i_zlGV3oMYms4Y-upsOetZVU |
 | knowledge/post-edit-model-samples.md | 15Klf5015y0sAehvLy3i0yRmx9nzcnPUCLyLKieBUbkM |
 | knowledge/slack-community-qa-knowledge.md | 1D1G2WUz7VrRKuu5JyyTvSdSJy1p-MfjtnNqH7Tyt1Jg |
 | knowledge/intangible-product-design-knowledge.md | 1dPQIUcOZW0BQ8GP9JFNTH9T5AILB2byBB7NDKIhXNtE |
